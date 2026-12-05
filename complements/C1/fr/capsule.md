@@ -1,0 +1,5 @@
+# C1. Compétiteur et sélection
+
+**Pourquoi.** Le compétiteur doit connaître les conditions de participation, la pesée, les critères de sélection et le recours, qui se jouent en quelques jours.
+
+**Contenu.** Licence active de la catégorie compétiteur à la clôture des engagements (Compétitions, art. 9, al. 1). Pesée par deux officiels du même sexe, sans image (Compétitions, art. 13). Rencontres éducatives sans titre pour les moins de douze ans (Compétitions, art. 11, al. 1). Critères publiés avant la saison, résultats et classement pour soixante-dix pour cent au moins (Compétitions, art. 23, al. 1 ; Compétitions, art. 23, al. 2). Liste publiée vingt et un jours avant le départ, avec le critère de chacun (Compétitions, art. 24, al. 3). Recours en cinq jours, décision en soixante-douze heures (Compétitions, art. 25, al. 1 ; Compétitions, art. 25, al. 2). Aucune somme ne peut être demandée contre une sélection (Compétitions, art. 26, al. 1). Pour l'international, renvoi vers les cours reconnus de l'AMA et du Comité international olympique (CIO) (Antidopage, art. 26 ; Manipulations, art. 19, al. 4).

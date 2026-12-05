@@ -1,0 +1,24 @@
+{
+ "code": "M07",
+ "langue": "fr",
+ "questions": [
+  {
+   "id": "M07-Q01",
+   "tranche": "toutes",
+   "question": "À qui va une alerte d'information du CCII ?",
+   "fondement": "CCII, art. 26"
+  },
+  {
+   "id": "M07-Q02",
+   "tranche": "toutes",
+   "question": "Que provoque une mise en demeure du CCII ?",
+   "fondement": "Statuts, art. 40, al. 3"
+  },
+  {
+   "id": "M07-Q03",
+   "tranche": "toutes",
+   "question": "Quand le rapport de contrôle est-il remis aux délégués ?",
+   "fondement": "Statuts, art. 40, al. 4"
+  }
+ ]
+}

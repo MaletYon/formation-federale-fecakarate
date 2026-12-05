@@ -1,0 +1,1351 @@
+{
+ "unites": {
+  "L1": {
+   "titre": "Ma Fédération en vingt minutes",
+   "duree_min": 20
+  },
+  "L2": {
+   "titre": "Ma licence et mon identifiant",
+   "duree_min": 20
+  },
+  "L3": {
+   "titre": "Mes droits et mes devoirs",
+   "duree_min": 20
+  },
+  "L4": {
+   "titre": "Protégé et protecteur",
+   "duree_min": 20
+  },
+  "L5": {
+   "titre": "Antidopage, ce qui me met en danger",
+   "duree_min": 20
+  },
+  "L6": {
+   "titre": "Paris et combats arrangés",
+   "duree_min": 20
+  },
+  "L7": {
+   "titre": "Mes données personnelles",
+   "duree_min": 20
+  },
+  "L8": {
+   "titre": "Me plaindre, me défendre, faire appel",
+   "duree_min": 20
+  },
+  "C1": {
+   "titre": "Compétiteur et sélection",
+   "duree_min": 20
+  },
+  "C2": {
+   "titre": "Passer un grade",
+   "duree_min": 20
+  },
+  "C3": {
+   "titre": "Prendre part à la vie fédérale",
+   "duree_min": 20
+  },
+  "C4": {
+   "titre": "Parent d'un licencié mineur",
+   "duree_min": 20
+  },
+  "C5": {
+   "titre": "Diaspora, styles et corps de métier",
+   "duree_min": 20
+  },
+  "R1": {
+   "titre": "Encadrer sans exposer (niveau socle du module 20)",
+   "duree_min": 20
+  },
+  "R2": {
+   "titre": "Le responsable face au dopage (niveau socle du module 18)",
+   "duree_min": 20
+  },
+  "R3": {
+   "titre": "Le responsable face aux paris et aux avantages (niveau socle du module 19)",
+   "duree_min": 20
+  },
+  "1": {
+   "titre": "Les textes fédéraux",
+   "duree_min": 120
+  },
+  "2": {
+   "titre": "La gestion financière",
+   "duree_min": 180
+  },
+  "3": {
+   "titre": "Le rapport d'activités",
+   "duree_min": 120
+  },
+  "4": {
+   "titre": "Le registre et les données personnelles",
+   "duree_min": 120
+  },
+  "5": {
+   "titre": "Éthique et déontologie",
+   "duree_min": 120
+  },
+  "6": {
+   "titre": "Gouvernance fédérale",
+   "duree_min": 120
+  },
+  "7": {
+   "titre": "Contrôler l'exécutif",
+   "duree_min": 120
+  },
+  "8": {
+   "titre": "Audit et commissariat aux comptes",
+   "duree_min": 120
+  },
+  "9": {
+   "titre": "Procédure disciplinaire",
+   "duree_min": 120
+  },
+  "10": {
+   "titre": "Organiser une élection",
+   "duree_min": 120
+  },
+  "11": {
+   "titre": "Grades, homologation et titres",
+   "duree_min": 120
+  },
+  "12": {
+   "titre": "L'arbitre et l'intégrité",
+   "duree_min": 120
+  },
+  "13": {
+   "titre": "Organiser une compétition",
+   "duree_min": 120
+  },
+  "14": {
+   "titre": "L'encadrement technique",
+   "duree_min": 120
+  },
+  "15": {
+   "titre": "Diriger un club affilié",
+   "duree_min": 120
+  },
+  "16": {
+   "titre": "L'entraîneur de club",
+   "duree_min": 120
+  },
+  "17": {
+   "titre": "Médecine et santé des athlètes",
+   "duree_min": 120
+  },
+  "18": {
+   "titre": "Antidopage",
+   "duree_min": 120
+  },
+  "19": {
+   "titre": "Intégrité des compétitions",
+   "duree_min": 120
+  },
+  "20": {
+   "titre": "Protection des athlètes",
+   "duree_min": 120
+  },
+  "21": {
+   "titre": "Représenter la Fédération sur une compétition",
+   "duree_min": 120
+  },
+  "22": {
+   "titre": "Conduire une délégation",
+   "duree_min": 120
+  },
+  "23": {
+   "titre": "Tenir une caisse de manifestation",
+   "duree_min": 60
+  },
+  "24": {
+   "titre": "Animer une ligue départementale ou d'arrondissement",
+   "duree_min": 120
+  },
+  "25": {
+   "titre": "Être référent antidopage",
+   "duree_min": 120
+  },
+  "26": {
+   "titre": "Travailler en commission",
+   "duree_min": 60
+  },
+  "27": {
+   "titre": "Représenter les athlètes",
+   "duree_min": 60
+  },
+  "28": {
+   "titre": "Corps de métier, styles et diaspora",
+   "duree_min": 120
+  },
+  "29": {
+   "titre": "Exercer une mission de transition",
+   "duree_min": 60
+  },
+  "30": {
+   "titre": "Administrer provisoirement",
+   "duree_min": 120
+  },
+  "31": {
+   "titre": "Superviser un scrutin",
+   "duree_min": 60
+  },
+  "32": {
+   "titre": "Instruire une affaire",
+   "duree_min": 120
+  },
+  "33": {
+   "titre": "Siéger à l'assemblée générale",
+   "duree_min": 60
+  },
+  "18c": {
+   "titre": "Antidopage",
+   "duree_min": 120
+  },
+  "19c": {
+   "titre": "Intégrité des compétitions",
+   "duree_min": 120
+  },
+  "20c": {
+   "titre": "Protection des athlètes",
+   "duree_min": 120
+  }
+ },
+ "parcours": [
+  {
+   "niveau": "Licencié",
+   "fonction": "Licencié sans fonction (facultatif, fortement recommandé)",
+   "mission_ponctuelle": false,
+   "ordre": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L6",
+    "L7",
+    "L8"
+   ],
+   "duree_min": 160
+  },
+  {
+   "niveau": "Licencié",
+   "fonction": "Délégué à une AG de la Fédération ou d'une ligue",
+   "mission_ponctuelle": false,
+   "ordre": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L6",
+    "L7",
+    "L8",
+    "33"
+   ],
+   "duree_min": 220
+  },
+  {
+   "niveau": "National",
+   "fonction": "Président et vice-présidents",
+   "mission_ponctuelle": false,
+   "ordre": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L6",
+    "L7",
+    "L8",
+    "1",
+    "5",
+    "R1",
+    "R2",
+    "R3",
+    "6",
+    "2",
+    "3"
+   ],
+   "duree_min": 880
+  },
+  {
+   "niveau": "National",
+   "fonction": "SG et SG adjoint",
+   "mission_ponctuelle": false,
+   "ordre": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L6",
+    "L7",
+    "L8",
+    "1",
+    "5",
+    "R1",
+    "R2",
+    "R3",
+    "6",
+    "4",
+    "3",
+    "10"
+   ],
+   "duree_min": 940
+  },
+  {
+   "niveau": "National",
+   "fonction": "CDF et CDF adjoint",
+   "mission_ponctuelle": false,
+   "ordre": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L6",
+    "L7",
+    "L8",
+    "1",
+    "5",
+    "R1",
+    "R2",
+    "R3",
+    "2",
+    "23",
+    "6"
+   ],
+   "duree_min": 820
+  },
+  {
+   "niveau": "National",
+   "fonction": "Conseillers du BE",
+   "mission_ponctuelle": false,
+   "ordre": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L6",
+    "L7",
+    "L8",
+    "1",
+    "5",
+    "R1",
+    "R2",
+    "R3",
+    "6",
+    "2"
+   ],
+   "duree_min": 760
+  },
+  {
+   "niveau": "Contrôle",
+   "fonction": "Membres du CA",
+   "mission_ponctuelle": false,
+   "ordre": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L6",
+    "L7",
+    "L8",
+    "1",
+    "5",
+    "R1",
+    "R2",
+    "R3",
+    "6",
+    "7"
+   ],
+   "duree_min": 700
+  },
+  {
+   "niveau": "Contrôle",
+   "fonction": "Commissaires aux comptes",
+   "mission_ponctuelle": false,
+   "ordre": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L6",
+    "L7",
+    "L8",
+    "1",
+    "5",
+    "R1",
+    "R2",
+    "R3",
+    "2",
+    "8"
+   ],
+   "duree_min": 760
+  },
+  {
+   "niveau": "Contrôle",
+   "fonction": "Membres du CCII",
+   "mission_ponctuelle": false,
+   "ordre": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L6",
+    "L7",
+    "L8",
+    "1",
+    "5",
+    "R1",
+    "R2",
+    "R3",
+    "2",
+    "7",
+    "8"
+   ],
+   "duree_min": 880
+  },
+  {
+   "niveau": "Contrôle",
+   "fonction": "Délégué à la protection des données",
+   "mission_ponctuelle": false,
+   "ordre": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L6",
+    "L7",
+    "L8",
+    "1",
+    "5",
+    "R1",
+    "R2",
+    "R3",
+    "4"
+   ],
+   "duree_min": 580
+  },
+  {
+   "niveau": "Justice",
+   "fonction": "Chambres juridictionnelles et comité d'éthique",
+   "mission_ponctuelle": false,
+   "ordre": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L6",
+    "L7",
+    "L8",
+    "1",
+    "5",
+    "R2",
+    "9",
+    "19c",
+    "20c"
+   ],
+   "duree_min": 780
+  },
+  {
+   "niveau": "Justice",
+   "fonction": "Chargés d'instruction",
+   "mission_ponctuelle": true,
+   "ordre": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L6",
+    "L7",
+    "L8",
+    "1",
+    "5",
+    "R1",
+    "R2",
+    "R3",
+    "32"
+   ],
+   "duree_min": 580
+  },
+  {
+   "niveau": "Élections",
+   "fonction": "Commission électorale",
+   "mission_ponctuelle": false,
+   "ordre": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L6",
+    "L7",
+    "L8",
+    "1",
+    "5",
+    "R1",
+    "R2",
+    "R3",
+    "4",
+    "10"
+   ],
+   "duree_min": 700
+  },
+  {
+   "niveau": "Élections",
+   "fonction": "Superviseurs et agents électoraux",
+   "mission_ponctuelle": true,
+   "ordre": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L6",
+    "L7",
+    "L8",
+    "1",
+    "5",
+    "R1",
+    "R2",
+    "R3",
+    "31"
+   ],
+   "duree_min": 520
+  },
+  {
+   "niveau": "Technique",
+   "fonction": "DTN, adjoints et cadres techniques",
+   "mission_ponctuelle": false,
+   "ordre": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L6",
+    "L7",
+    "L8",
+    "1",
+    "5",
+    "R1",
+    "R3",
+    "4",
+    "14",
+    "11",
+    "13",
+    "18c"
+   ],
+   "duree_min": 1040
+  },
+  {
+   "niveau": "Technique",
+   "fonction": "Commission des grades et jurés",
+   "mission_ponctuelle": false,
+   "ordre": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L6",
+    "L7",
+    "L8",
+    "1",
+    "5",
+    "R1",
+    "R2",
+    "R3",
+    "4",
+    "11"
+   ],
+   "duree_min": 700
+  },
+  {
+   "niveau": "Technique",
+   "fonction": "Commission médicale",
+   "mission_ponctuelle": false,
+   "ordre": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L6",
+    "L7",
+    "L8",
+    "1",
+    "5",
+    "R1",
+    "R3",
+    "4",
+    "17",
+    "18c"
+   ],
+   "duree_min": 800
+  },
+  {
+   "niveau": "Technique",
+   "fonction": "Entraîneurs des sélections",
+   "mission_ponctuelle": false,
+   "ordre": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L6",
+    "L7",
+    "L8",
+    "1",
+    "5",
+    "14",
+    "18c",
+    "19c",
+    "20c"
+   ],
+   "duree_min": 880
+  },
+  {
+   "niveau": "Référents",
+   "fonction": "Référent de protection et référents de ligue",
+   "mission_ponctuelle": false,
+   "ordre": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L6",
+    "L7",
+    "L8",
+    "1",
+    "5",
+    "R2",
+    "R3",
+    "20c"
+   ],
+   "duree_min": 560
+  },
+  {
+   "niveau": "Référents",
+   "fonction": "Référent intégrité",
+   "mission_ponctuelle": false,
+   "ordre": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L6",
+    "L7",
+    "L8",
+    "1",
+    "5",
+    "R1",
+    "R2",
+    "19c"
+   ],
+   "duree_min": 560
+  },
+  {
+   "niveau": "Référents",
+   "fonction": "Référent antidopage",
+   "mission_ponctuelle": false,
+   "ordre": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L6",
+    "L7",
+    "L8",
+    "1",
+    "5",
+    "R1",
+    "R3",
+    "17",
+    "18c",
+    "25"
+   ],
+   "duree_min": 800
+  },
+  {
+   "niveau": "Compétitions",
+   "fonction": "Arbitres, juges et officiels",
+   "mission_ponctuelle": false,
+   "ordre": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L6",
+    "L7",
+    "L8",
+    "1",
+    "5",
+    "R1",
+    "R2",
+    "12",
+    "19c"
+   ],
+   "duree_min": 680
+  },
+  {
+   "niveau": "Compétitions",
+   "fonction": "Comités d'organisation",
+   "mission_ponctuelle": true,
+   "ordre": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L6",
+    "L7",
+    "L8",
+    "1",
+    "5",
+    "R1",
+    "R2",
+    "R3",
+    "13",
+    "2"
+   ],
+   "duree_min": 760
+  },
+  {
+   "niveau": "Compétitions",
+   "fonction": "Délégués fédéraux",
+   "mission_ponctuelle": true,
+   "ordre": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L6",
+    "L7",
+    "L8",
+    "1",
+    "5",
+    "R1",
+    "R2",
+    "R3",
+    "13",
+    "21"
+   ],
+   "duree_min": 700
+  },
+  {
+   "niveau": "Compétitions",
+   "fonction": "Chefs de délégation",
+   "mission_ponctuelle": true,
+   "ordre": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L6",
+    "L7",
+    "L8",
+    "1",
+    "5",
+    "R2",
+    "R3",
+    "14",
+    "20c",
+    "22"
+   ],
+   "duree_min": 800
+  },
+  {
+   "niveau": "Compétitions",
+   "fonction": "Régisseurs de caisse",
+   "mission_ponctuelle": true,
+   "ordre": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L6",
+    "L7",
+    "L8",
+    "1",
+    "5",
+    "R1",
+    "R2",
+    "R3",
+    "23"
+   ],
+   "duree_min": 520
+  },
+  {
+   "niveau": "Ligue régionale",
+   "fonction": "Président",
+   "mission_ponctuelle": false,
+   "ordre": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L6",
+    "L7",
+    "L8",
+    "1",
+    "5",
+    "R1",
+    "R2",
+    "R3",
+    "6",
+    "2",
+    "3",
+    "4"
+   ],
+   "duree_min": 1000
+  },
+  {
+   "niveau": "Ligue régionale",
+   "fonction": "Vice-président",
+   "mission_ponctuelle": false,
+   "ordre": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L6",
+    "L7",
+    "L8",
+    "1",
+    "5",
+    "R1",
+    "R2",
+    "R3",
+    "3",
+    "13"
+   ],
+   "duree_min": 700
+  },
+  {
+   "niveau": "Ligue régionale",
+   "fonction": "SG et SG adjoint",
+   "mission_ponctuelle": false,
+   "ordre": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L6",
+    "L7",
+    "L8",
+    "1",
+    "5",
+    "R1",
+    "R2",
+    "R3",
+    "3",
+    "4"
+   ],
+   "duree_min": 700
+  },
+  {
+   "niveau": "Ligue régionale",
+   "fonction": "Responsable financier et adjoint",
+   "mission_ponctuelle": false,
+   "ordre": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L6",
+    "L7",
+    "L8",
+    "1",
+    "5",
+    "R1",
+    "R2",
+    "R3",
+    "2",
+    "23",
+    "3"
+   ],
+   "duree_min": 820
+  },
+  {
+   "niveau": "Ligue régionale",
+   "fonction": "Contrôleur des comptes",
+   "mission_ponctuelle": false,
+   "ordre": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L6",
+    "L7",
+    "L8",
+    "1",
+    "5",
+    "R1",
+    "R2",
+    "R3",
+    "2",
+    "8"
+   ],
+   "duree_min": 760
+  },
+  {
+   "niveau": "Ligue dép. ou d'arr.",
+   "fonction": "Président",
+   "mission_ponctuelle": false,
+   "ordre": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L6",
+    "L7",
+    "L8",
+    "1",
+    "5",
+    "R1",
+    "R2",
+    "R3",
+    "24",
+    "3"
+   ],
+   "duree_min": 700
+  },
+  {
+   "niveau": "Ligue dép. ou d'arr.",
+   "fonction": "Vice-président",
+   "mission_ponctuelle": false,
+   "ordre": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L6",
+    "L7",
+    "L8",
+    "1",
+    "5",
+    "R1",
+    "R2",
+    "R3",
+    "24",
+    "13"
+   ],
+   "duree_min": 700
+  },
+  {
+   "niveau": "Ligue dép. ou d'arr.",
+   "fonction": "SG",
+   "mission_ponctuelle": false,
+   "ordre": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L6",
+    "L7",
+    "L8",
+    "1",
+    "5",
+    "R1",
+    "R2",
+    "R3",
+    "24",
+    "4"
+   ],
+   "duree_min": 700
+  },
+  {
+   "niveau": "Ligue dép. ou d'arr.",
+   "fonction": "Responsable financier",
+   "mission_ponctuelle": false,
+   "ordre": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L6",
+    "L7",
+    "L8",
+    "1",
+    "5",
+    "R1",
+    "R2",
+    "R3",
+    "24",
+    "23",
+    "2"
+   ],
+   "duree_min": 820
+  },
+  {
+   "niveau": "Ligue dép. ou d'arr.",
+   "fonction": "Contrôleur des comptes",
+   "mission_ponctuelle": false,
+   "ordre": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L6",
+    "L7",
+    "L8",
+    "1",
+    "5",
+    "R1",
+    "R2",
+    "R3",
+    "24",
+    "8"
+   ],
+   "duree_min": 700
+  },
+  {
+   "niveau": "Clubs",
+   "fonction": "Président, secrétaire et trésorier",
+   "mission_ponctuelle": false,
+   "ordre": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L6",
+    "L7",
+    "L8",
+    "1",
+    "5",
+    "R1",
+    "R2",
+    "R3",
+    "15"
+   ],
+   "duree_min": 580
+  },
+  {
+   "niveau": "Clubs",
+   "fonction": "Entraîneurs, moniteurs et assistants",
+   "mission_ponctuelle": false,
+   "ordre": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L6",
+    "L7",
+    "L8",
+    "1",
+    "5",
+    "16",
+    "18c",
+    "19c",
+    "20c"
+   ],
+   "duree_min": 880
+  },
+  {
+   "niveau": "Commissions",
+   "fonction": "Membre d'une commission spécialisée",
+   "mission_ponctuelle": false,
+   "ordre": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L6",
+    "L7",
+    "L8",
+    "1",
+    "5",
+    "R1",
+    "R2",
+    "R3",
+    "26",
+    "D"
+   ],
+   "duree_min": 640
+  },
+  {
+   "niveau": "Commissions",
+   "fonction": "Président d'une commission spécialisée",
+   "mission_ponctuelle": false,
+   "ordre": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L6",
+    "L7",
+    "L8",
+    "1",
+    "5",
+    "R1",
+    "R2",
+    "R3",
+    "26",
+    "D",
+    "3"
+   ],
+   "duree_min": 760
+  },
+  {
+   "niveau": "Commissions",
+   "fonction": "Commission des athlètes et représentants des athlètes",
+   "mission_ponctuelle": false,
+   "ordre": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L6",
+    "L7",
+    "L8",
+    "1",
+    "5",
+    "R1",
+    "R2",
+    "R3",
+    "26",
+    "27"
+   ],
+   "duree_min": 580
+  },
+  {
+   "niveau": "Structures",
+   "fonction": "Dirigeants de structures conventionnées et de groupements",
+   "mission_ponctuelle": false,
+   "ordre": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L6",
+    "L7",
+    "L8",
+    "5",
+    "R1",
+    "28"
+   ],
+   "duree_min": 420
+  },
+  {
+   "niveau": "Structures",
+   "fonction": "Référents techniques de style",
+   "mission_ponctuelle": false,
+   "ordre": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L6",
+    "L7",
+    "L8",
+    "1",
+    "5",
+    "R1",
+    "R2",
+    "R3",
+    "28",
+    "11"
+   ],
+   "duree_min": 700
+  },
+  {
+   "niveau": "Transition",
+   "fonction": "Commission électorale transitoire",
+   "mission_ponctuelle": true,
+   "ordre": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L6",
+    "L7",
+    "L8",
+    "1",
+    "5",
+    "R1",
+    "R2",
+    "R3",
+    "29",
+    "4",
+    "10"
+   ],
+   "duree_min": 760
+  },
+  {
+   "niveau": "Transition",
+   "fonction": "Collège de contrôle transitoire",
+   "mission_ponctuelle": true,
+   "ordre": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L6",
+    "L7",
+    "L8",
+    "1",
+    "5",
+    "R1",
+    "R2",
+    "R3",
+    "29",
+    "2",
+    "7",
+    "8"
+   ],
+   "duree_min": 940
+  },
+  {
+   "niveau": "Transition",
+   "fonction": "Formation juridictionnelle transitoire",
+   "mission_ponctuelle": true,
+   "ordre": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L6",
+    "L7",
+    "L8",
+    "1",
+    "5",
+    "R2",
+    "29",
+    "9",
+    "19c",
+    "20c"
+   ],
+   "duree_min": 840
+  },
+  {
+   "niveau": "Vivier",
+   "fonction": "Administrateur provisoire",
+   "mission_ponctuelle": true,
+   "ordre": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L6",
+    "L7",
+    "L8",
+    "1",
+    "5",
+    "R1",
+    "R2",
+    "R3",
+    "30",
+    "6",
+    "2",
+    "3"
+   ],
+   "duree_min": 1000
+  },
+  {
+   "niveau": "Vivier",
+   "fonction": "Assesseur",
+   "mission_ponctuelle": true,
+   "ordre": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L6",
+    "L7",
+    "L8",
+    "1",
+    "5",
+    "R1",
+    "R2",
+    "R3",
+    "30",
+    "6"
+   ],
+   "duree_min": 700
+  },
+  {
+   "niveau": "Vivier",
+   "fonction": "Assesseur responsable financier",
+   "mission_ponctuelle": true,
+   "ordre": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L6",
+    "L7",
+    "L8",
+    "1",
+    "5",
+    "R1",
+    "R2",
+    "R3",
+    "30",
+    "2",
+    "23"
+   ],
+   "duree_min": 820
+  },
+  {
+   "niveau": "Formation",
+   "fonction": "Responsable pédagogique et formateurs",
+   "mission_ponctuelle": false,
+   "ordre": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L6",
+    "L7",
+    "L8",
+    "1",
+    "5",
+    "R1",
+    "R2",
+    "R3",
+    "E"
+   ],
+   "duree_min": 460
+  }
+ ]
+}

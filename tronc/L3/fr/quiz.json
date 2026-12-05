@@ -1,0 +1,54 @@
+{
+ "code": "L3",
+ "langue": "fr",
+ "questions": [
+  {
+   "id": "L3-Q01",
+   "tranche": "toutes",
+   "question": "Ta licence est inactive. Peux-tu contester une décision qui te concerne ?",
+   "fondement": "Statuts, art. 15, al. 1"
+  },
+  {
+   "id": "L3-Q02",
+   "tranche": "toutes",
+   "question": "Menacer un arbitre, c'est quel type de faute ?",
+   "fondement": "Statuts, art. 42, al. 2"
+  },
+  {
+   "id": "L3-Q03",
+   "tranche": "toutes",
+   "question": "Combien de jours avant l'audience dois-tu être convoqué, hors urgence ?",
+   "fondement": "Discipline, art. 35, al. 1"
+  },
+  {
+   "id": "L3-Q04",
+   "tranche": "toutes",
+   "question": "Critiquer poliment une décision de la Fédération est-il une faute ?",
+   "fondement": "Éthique, art. 27, al. 3"
+  },
+  {
+   "id": "L3-Q05",
+   "tranche": "+ 21 ans",
+   "question": "Peux-tu te faire représenter par un avocat devant la chambre ?",
+   "fondement": "Discipline, art. 35, al. 2"
+  },
+  {
+   "id": "L3-Q06",
+   "tranche": "18-21 ans",
+   "question": "À 20 ans, qui exerce ton recours interne ?",
+   "fondement": "Statuts, art. 8, f"
+  },
+  {
+   "id": "L3-Q07",
+   "tranche": "15-18 ans",
+   "question": "À 16 ans, la décision qui te sanctionne est-elle publiée sous ton nom ?",
+   "fondement": "Statuts, art. 41, al. 4"
+  },
+  {
+   "id": "L3-Q08",
+   "tranche": "- 15 ans",
+   "question": "Mentir sur son poids à la pesée, est-ce permis ?",
+   "fondement": "Éthique, art. 19, al. 2"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "code": "R2",
+ "langue": "fr",
+ "questions": [
+  {
+   "id": "R2-Q01",
+   "tranche": "toutes",
+   "question": "Un sponsor offre des compléments au club. Peut-on les distribuer ?",
+   "fondement": "Antidopage, art. 18, al. 2"
+  },
+  {
+   "id": "R2-Q02",
+   "tranche": "toutes",
+   "question": "À qui signaler un soupçon visant un membre du BE ?",
+   "fondement": "Antidopage, art. 19, al. 5"
+  },
+  {
+   "id": "R2-Q03",
+   "tranche": "toutes",
+   "question": "Peut-on inscrire un athlète sans acceptation écrite valide ?",
+   "fondement": "Antidopage, art. 15, al. 5"
+  },
+  {
+   "id": "R2-Q04",
+   "tranche": "toutes",
+   "question": "Le responsable doit-il informer l'ONAD d'une décision rendue contre lui ?",
+   "fondement": "Antidopage, art. 13, al. 1"
+  }
+ ]
+}

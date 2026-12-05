@@ -1,0 +1,36 @@
+{
+ "code": "M28",
+ "langue": "fr",
+ "questions": [
+  {
+   "id": "M28-Q01",
+   "tranche": "toutes",
+   "question": "Une organisation de style peut-elle délivrer un 3e DAN reconnu par la Fédération ?",
+   "fondement": "Diaspora, art. 2, al. 3"
+  },
+  {
+   "id": "M28-Q02",
+   "tranche": "toutes",
+   "question": "Le silence du CA après quatre-vingt-dix jours sur une demande de convention vaut quoi ?",
+   "fondement": "Diaspora, art. 5, al. 3"
+  },
+  {
+   "id": "M28-Q03",
+   "tranche": "toutes",
+   "question": "Un groupement de la diaspora peut-il organiser un passage de grade à l'étranger ?",
+   "fondement": "Diaspora, art. 16, al. 3"
+  },
+  {
+   "id": "M28-Q04",
+   "tranche": "toutes",
+   "question": "Le référent technique de style a-t-il autorité sur les clubs ?",
+   "fondement": "Diaspora, art. 8, al. 2"
+  },
+  {
+   "id": "M28-Q05",
+   "tranche": "toutes",
+   "question": "Quelle fonction exige la nationalité du pays ?",
+   "fondement": "Diaspora, art. 12, al. 2"
+  }
+ ]
+}

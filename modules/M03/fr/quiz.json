@@ -1,0 +1,24 @@
+{
+ "code": "M03",
+ "langue": "fr",
+ "questions": [
+  {
+   "id": "M03-Q01",
+   "tranche": "toutes",
+   "question": "Quelles sont les trois conditions d'une ligue fonctionnelle ?",
+   "fondement": "Statuts, art. 52, al. 1"
+  },
+  {
+   "id": "M03-Q02",
+   "tranche": "toutes",
+   "question": "Date limite de transmission pour une ligue régionale ?",
+   "fondement": "Ligues, art. 21, al. 2"
+  },
+  {
+   "id": "M03-Q03",
+   "tranche": "toutes",
+   "question": "Dans quel délai une commission remet-elle son rapport ?",
+   "fondement": "Commissions, art. 21, al. 1"
+  }
+ ]
+}

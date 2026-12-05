@@ -1,0 +1,36 @@
+{
+ "code": "M33",
+ "langue": "fr",
+ "questions": [
+  {
+   "id": "M33-Q01",
+   "tranche": "toutes",
+   "question": "Combien de mandats un délégué peut-il porter ?",
+   "fondement": "Statuts, art. 23, al. 1"
+  },
+  {
+   "id": "M33-Q02",
+   "tranche": "toutes",
+   "question": "Dans quel délai adresser une question écrite au BE ?",
+   "fondement": "RI, art. 19, al. 1"
+  },
+  {
+   "id": "M33-Q03",
+   "tranche": "toutes",
+   "question": "Le vote sur le quitus est-il secret ?",
+   "fondement": "Statuts, art. 24, al. 3"
+  },
+  {
+   "id": "M33-Q04",
+   "tranche": "toutes",
+   "question": "Quel document sur la formation reçoit-on avant le quitus ?",
+   "fondement": "RI, art. 21, al. 1"
+  },
+  {
+   "id": "M33-Q05",
+   "tranche": "toutes",
+   "question": "Quand la liste des votants est-elle close ?",
+   "fondement": "RI, art. 16, al. 2"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "code": "M31",
+ "langue": "fr",
+ "questions": [
+  {
+   "id": "M31-Q01",
+   "tranche": "toutes",
+   "question": "Le superviseur peut-il trancher une réclamation sur la recevabilité d'une liste ?",
+   "fondement": "Électoral, art. 44, al. 4"
+  },
+  {
+   "id": "M31-Q02",
+   "tranche": "toutes",
+   "question": "Dans quel délai remettre le rapport ?",
+   "fondement": "Électoral, art. 48, al. 1"
+  },
+  {
+   "id": "M31-Q03",
+   "tranche": "toutes",
+   "question": "Un électeur de la ligue peut-il la superviser ?",
+   "fondement": "Électoral, art. 42, al. 3"
+  },
+  {
+   "id": "M31-Q04",
+   "tranche": "toutes",
+   "question": "Le dépouillement est-il public ?",
+   "fondement": "Électoral, art. 32, al. 1"
+  },
+  {
+   "id": "M31-Q05",
+   "tranche": "toutes",
+   "question": "Dans quel délai un candidat demande-t-il la récusation ?",
+   "fondement": "Électoral, art. 43, al. 3"
+  }
+ ]
+}

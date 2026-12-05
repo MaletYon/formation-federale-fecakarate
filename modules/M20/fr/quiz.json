@@ -1,0 +1,24 @@
+{
+ "code": "M20",
+ "langue": "fr",
+ "questions": [
+  {
+   "id": "M20-Q01",
+   "tranche": "toutes",
+   "question": "Dans quel délai le référent saisit-il la justice pour des faits sur un mineur ?",
+   "fondement": "Protection, art. 22, al. 1"
+  },
+  {
+   "id": "M20-Q02",
+   "tranche": "toutes",
+   "question": "Peut-on confronter la victime mineure à la personne mise en cause ?",
+   "fondement": "Protection, art. 25, al. 3"
+  },
+  {
+   "id": "M20-Q03",
+   "tranche": "toutes",
+   "question": "Un échange d'images intimes entre adolescents relève-t-il de la politique ?",
+   "fondement": "Protection, art. 26, al. 3"
+  }
+ ]
+}

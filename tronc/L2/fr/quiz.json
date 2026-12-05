@@ -1,0 +1,54 @@
+{
+ "code": "L2",
+ "langue": "fr",
+ "questions": [
+  {
+   "id": "L2-Q01",
+   "tranche": "toutes",
+   "question": "Ta licence était active au 31 décembre et tu n'as pas encore payé le 20 janvier. Peux-tu concourir ?",
+   "fondement": "Statuts, art. 14, al. 1"
+  },
+  {
+   "id": "L2-Q02",
+   "tranche": "toutes",
+   "question": "Tu as payé ton club, qui n'a pas reversé. Es-tu privé de compétition ?",
+   "fondement": "Statuts, art. 14, al. 3"
+  },
+  {
+   "id": "L2-Q03",
+   "tranche": "toutes",
+   "question": "Un inconnu te donne par message un numéro de compte « de la Fédération ». Que fais-tu ?",
+   "fondement": "Licences, art. 24, al. 3"
+  },
+  {
+   "id": "L2-Q04",
+   "tranche": "toutes",
+   "question": "Ton ancien club exige une indemnité pour te laisser partir. Est-ce permis ?",
+   "fondement": "Licences, art. 30, al. 4"
+  },
+  {
+   "id": "L2-Q05",
+   "tranche": "+ 21 ans",
+   "question": "Combien de saisons sans paiement font perdre la qualité de membre ?",
+   "fondement": "Statuts, art. 16, al. 2"
+  },
+  {
+   "id": "L2-Q06",
+   "tranche": "18-21 ans",
+   "question": "À 19 ans, qui signe ta demande de changement de club ?",
+   "fondement": "Statuts, art. 8, f"
+  },
+  {
+   "id": "L2-Q07",
+   "tranche": "15-18 ans",
+   "question": "À 16 ans, qui signe ta demande de licence ?",
+   "fondement": "Licences, art. 14, al. 3"
+  },
+  {
+   "id": "L2-Q08",
+   "tranche": "- 15 ans",
+   "question": "Qui garde le mot de passe de ton compte ?",
+   "fondement": "Licences, art. 27, al. 5"
+  }
+ ]
+}

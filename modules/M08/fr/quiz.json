@@ -1,0 +1,24 @@
+{
+ "code": "M08",
+ "langue": "fr",
+ "questions": [
+  {
+   "id": "M08-Q01",
+   "tranche": "toutes",
+   "question": "Les commissaires aux comptes votent-ils à l'AG ?",
+   "fondement": "Statuts, art. 38, al. 2"
+  },
+  {
+   "id": "M08-Q02",
+   "tranche": "toutes",
+   "question": "Qui contrôle les comptes d'une ligue départementale ?",
+   "fondement": "Statuts, art. 38, al. 3"
+  },
+  {
+   "id": "M08-Q03",
+   "tranche": "toutes",
+   "question": "Dans quel délai une ligue vire-t-elle le solde d'un compte propre audité ?",
+   "fondement": "CCII, art. 25, al. 4"
+  }
+ ]
+}

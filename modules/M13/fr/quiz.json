@@ -1,0 +1,24 @@
+{
+ "code": "M13",
+ "langue": "fr",
+ "questions": [
+  {
+   "id": "M13-Q01",
+   "tranche": "toutes",
+   "question": "Combien de jours avant une compétition nationale demander l'autorisation ?",
+   "fondement": "Compétitions, art. 5, al. 2"
+  },
+  {
+   "id": "M13-Q02",
+   "tranche": "toutes",
+   "question": "Une compétition sans médecin est-elle possible ?",
+   "fondement": "Compétitions, art. 14, al. 1"
+  },
+  {
+   "id": "M13-Q03",
+   "tranche": "toutes",
+   "question": "Durée de suspension après une commotion pour un moins de dix-huit ans ?",
+   "fondement": "Compétitions, art. 15, al. 2"
+  }
+ ]
+}

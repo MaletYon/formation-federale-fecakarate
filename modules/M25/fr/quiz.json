@@ -1,0 +1,36 @@
+{
+ "code": "M25",
+ "langue": "fr",
+ "questions": [
+  {
+   "id": "M25-Q01",
+   "tranche": "toutes",
+   "question": "Le référent informe-t-il le Président d'un signalement reçu ?",
+   "fondement": "Antidopage, art. 19, al. 4"
+  },
+  {
+   "id": "M25-Q02",
+   "tranche": "toutes",
+   "question": "Dans quel délai transmet-il un signalement ?",
+   "fondement": "Antidopage, art. 19, al. 4"
+  },
+  {
+   "id": "M25-Q03",
+   "tranche": "toutes",
+   "question": "Conserve-t-il la copie d'une demande d'AUT ?",
+   "fondement": "Antidopage, art. 17, al. 2"
+  },
+  {
+   "id": "M25-Q04",
+   "tranche": "toutes",
+   "question": "Son rapport annuel peut-il citer un athlète contrôlé positif ?",
+   "fondement": "Antidopage, art. 33"
+  },
+  {
+   "id": "M25-Q05",
+   "tranche": "toutes",
+   "question": "Le référent peut-il être sélectionneur ?",
+   "fondement": "Antidopage, art. 10"
+  }
+ ]
+}

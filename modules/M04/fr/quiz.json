@@ -1,0 +1,24 @@
+{
+ "code": "M04",
+ "langue": "fr",
+ "questions": [
+  {
+   "id": "M04-Q01",
+   "tranche": "toutes",
+   "question": "Qui tient le registre national ?",
+   "fondement": "Statuts, art. 83, al. 1"
+  },
+  {
+   "id": "M04-Q02",
+   "tranche": "toutes",
+   "question": "À qui signaler un soupçon de violation de données ?",
+   "fondement": "Données, art. 24, al. 1"
+  },
+  {
+   "id": "M04-Q03",
+   "tranche": "toutes",
+   "question": "Un responsable qui accède aux données d'autrui doit-il une double authentification ?",
+   "fondement": "Licences, art. 27, al. 3"
+  }
+ ]
+}

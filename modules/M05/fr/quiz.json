@@ -1,0 +1,24 @@
+{
+ "code": "M05",
+ "langue": "fr",
+ "questions": [
+  {
+   "id": "M05-Q01",
+   "tranche": "toutes",
+   "question": "Peut-on accepter une petite somme d'argent en cadeau ?",
+   "fondement": "Éthique, art. 13, al. 1"
+  },
+  {
+   "id": "M05-Q02",
+   "tranche": "toutes",
+   "question": "Quand remettre sa déclaration d'intérêts ?",
+   "fondement": "Éthique, art. 16, al. 1"
+  },
+  {
+   "id": "M05-Q03",
+   "tranche": "toutes",
+   "question": "À qui transmettre une violence signalée au comité d'éthique ?",
+   "fondement": "Éthique, art. 30, al. 4"
+  }
+ ]
+}

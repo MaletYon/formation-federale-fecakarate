@@ -1,0 +1,24 @@
+{
+ "code": "M12",
+ "langue": "fr",
+ "questions": [
+  {
+   "id": "M12-Q01",
+   "tranche": "toutes",
+   "question": "Combien de jours avant la compétition les officiels sont-ils désignés ?",
+   "fondement": "Arbitrage, art. 12, al. 1"
+  },
+  {
+   "id": "M12-Q02",
+   "tranche": "toutes",
+   "question": "Un lien apparaît pendant la compétition. Que fait l'officiel ?",
+   "fondement": "Arbitrage, art. 14, al. 1"
+  },
+  {
+   "id": "M12-Q03",
+   "tranche": "toutes",
+   "question": "Un parent offre un cadeau à un juge. Que fait le juge ?",
+   "fondement": "Manipulations, art. 15"
+  }
+ ]
+}

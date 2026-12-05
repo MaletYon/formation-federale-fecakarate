@@ -1,0 +1,24 @@
+{
+ "code": "M02",
+ "langue": "fr",
+ "questions": [
+  {
+   "id": "M02-Q01",
+   "tranche": "toutes",
+   "question": "Quelles sont les quatre étapes de la dépense ?",
+   "fondement": "Financier, art. 13, al. 1"
+  },
+  {
+   "id": "M02-Q02",
+   "tranche": "toutes",
+   "question": "La signature seule du Président permet-elle de payer ?",
+   "fondement": "Financier, art. 15, al. 3"
+  },
+  {
+   "id": "M02-Q03",
+   "tranche": "toutes",
+   "question": "Peut-on fractionner un achat pour éviter trois devis ?",
+   "fondement": "Financier, art. 17, al. 3"
+  }
+ ]
+}

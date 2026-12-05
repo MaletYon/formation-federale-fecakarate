@@ -1,0 +1,54 @@
+{
+ "code": "L6",
+ "langue": "fr",
+ "questions": [
+  {
+   "id": "L6-Q01",
+   "tranche": "toutes",
+   "question": "Peux-tu parier sur un championnat de karaté organisé à l'étranger ?",
+   "fondement": "Manipulations, art. 6, al. 1"
+  },
+  {
+   "id": "L6-Q02",
+   "tranche": "toutes",
+   "question": "Un forfait pour une blessure constatée est-il une manipulation ?",
+   "fondement": "Manipulations, art. 7, al. 3"
+  },
+  {
+   "id": "L6-Q03",
+   "tranche": "toutes",
+   "question": "Quelqu'un te propose de perdre et tu refuses. Dois-tu encore signaler ?",
+   "fondement": "Manipulations, art. 10, al. 1"
+  },
+  {
+   "id": "L6-Q04",
+   "tranche": "toutes",
+   "question": "Peux-tu signaler anonymement ?",
+   "fondement": "Manipulations, art. 20, al. 4"
+  },
+  {
+   "id": "L6-Q05",
+   "tranche": "+ 21 ans",
+   "question": "Peux-tu promouvoir un site de paris sur le karaté sur ton compte ?",
+   "fondement": "Manipulations, art. 6, al. 4"
+  },
+  {
+   "id": "L6-Q06",
+   "tranche": "18-21 ans",
+   "question": "Révéler à un parieur la blessure cachée d'un coéquipier est-il permis ?",
+   "fondement": "Manipulations, art. 9"
+  },
+  {
+   "id": "L6-Q07",
+   "tranche": "15-18 ans",
+   "question": "Un adulte te dit de t'effacer devant ton coéquipier. Est-ce une manipulation ?",
+   "fondement": "Manipulations, art. 7, al. 2"
+  },
+  {
+   "id": "L6-Q08",
+   "tranche": "- 15 ans",
+   "question": "As-tu le droit de perdre exprès un combat ?",
+   "fondement": "Manipulations, art. 7, al. 2"
+  }
+ ]
+}

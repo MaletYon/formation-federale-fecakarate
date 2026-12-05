@@ -1,0 +1,24 @@
+{
+ "code": "M18",
+ "langue": "fr",
+ "questions": [
+  {
+   "id": "M18-Q01",
+   "tranche": "toutes",
+   "question": "Les violations antidopage sont-elles jugées par les chambres fédérales ?",
+   "fondement": "Statuts, art. 79, al. 4"
+  },
+  {
+   "id": "M18-Q02",
+   "tranche": "toutes",
+   "question": "Un encadrant lui-même suspendu peut-il fournir un service à un sportif ?",
+   "fondement": "Antidopage, art. 12, h"
+  },
+  {
+   "id": "M18-Q03",
+   "tranche": "toutes",
+   "question": "Quand la Fédération diffuse-t-elle la liste des interdictions ?",
+   "fondement": "Antidopage, art. 9"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "code": "M19",
+ "langue": "fr",
+ "questions": [
+  {
+   "id": "M19-Q01",
+   "tranche": "toutes",
+   "question": "La peur des représailles dispense-t-elle de signaler ?",
+   "fondement": "Manipulations, art. 10, al. 2"
+  },
+  {
+   "id": "M19-Q02",
+   "tranche": "toutes",
+   "question": "Un officiel peut-il parier sur un match de football d'un club de son ressort ?",
+   "fondement": "Manipulations, art. 6, al. 5"
+  },
+  {
+   "id": "M19-Q03",
+   "tranche": "toutes",
+   "question": "À qui signaler une approche qui vise le référent intégrité ?",
+   "fondement": "Manipulations, art. 20, al. 3"
+  }
+ ]
+}

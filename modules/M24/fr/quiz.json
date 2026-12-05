@@ -1,0 +1,36 @@
+{
+ "code": "M24",
+ "langue": "fr",
+ "questions": [
+  {
+   "id": "M24-Q01",
+   "tranche": "toutes",
+   "question": "Le bureau d'arrondissement peut-il suspendre un club qui ne paie pas ?",
+   "fondement": "Ligues, art. 13"
+  },
+  {
+   "id": "M24-Q02",
+   "tranche": "toutes",
+   "question": "Le trésorier garde les fonds sur son téléphone personnel par commodité. Est-ce permis ?",
+   "fondement": "Ligues, art. 20, al. 2"
+  },
+  {
+   "id": "M24-Q03",
+   "tranche": "toutes",
+   "question": "Le quorum n'est pas atteint. Que dresse-t-on et sous quel délai le transmet-on ?",
+   "fondement": "Ligues, art. 11, al. 1"
+  },
+  {
+   "id": "M24-Q04",
+   "tranche": "toutes",
+   "question": "Quel est l'organe supérieur d'une ligue d'arrondissement ?",
+   "fondement": "Statuts, art. 8, g"
+  },
+  {
+   "id": "M24-Q05",
+   "tranche": "toutes",
+   "question": "Le président refuse de signer une dépense votée. Qui l'accomplit après mise en demeure ?",
+   "fondement": "Statuts, art. 60, al. 2"
+  }
+ ]
+}

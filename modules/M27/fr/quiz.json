@@ -1,0 +1,36 @@
+{
+ "code": "M27",
+ "langue": "fr",
+ "questions": [
+  {
+   "id": "M27-Q01",
+   "tranche": "toutes",
+   "question": "À partir de quel âge est-on éligible à la commission des athlètes ?",
+   "fondement": "Électoral, art. 36, al. 2"
+  },
+  {
+   "id": "M27-Q02",
+   "tranche": "toutes",
+   "question": "Quelle part de femmes au moins dans la commission ?",
+   "fondement": "Statuts, art. 49, al. 3"
+  },
+  {
+   "id": "M27-Q03",
+   "tranche": "toutes",
+   "question": "La commission des athlètes peut-elle être supprimée par le CA ?",
+   "fondement": "Commissions, art. 28, al. 1"
+  },
+  {
+   "id": "M27-Q04",
+   "tranche": "toutes",
+   "question": "Combien de représentants à l'AG élit-elle ?",
+   "fondement": "Électoral, art. 36, al. 4"
+  },
+  {
+   "id": "M27-Q05",
+   "tranche": "toutes",
+   "question": "Sur quoi doit-elle être consultée ?",
+   "fondement": "Commissions, art. 5"
+  }
+ ]
+}

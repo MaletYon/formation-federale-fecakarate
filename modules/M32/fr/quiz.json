@@ -1,0 +1,36 @@
+{
+ "code": "M32",
+ "langue": "fr",
+ "questions": [
+  {
+   "id": "M32-Q01",
+   "tranche": "toutes",
+   "question": "Le chargé d'instruction propose-t-il une sanction ?",
+   "fondement": "Discipline, art. 28, al. 3"
+  },
+  {
+   "id": "M32-Q02",
+   "tranche": "toutes",
+   "question": "Dans quel délai remettre le rapport ?",
+   "fondement": "Discipline, art. 33, al. 2"
+  },
+  {
+   "id": "M32-Q03",
+   "tranche": "toutes",
+   "question": "Un signalement anonyme peut-il fonder seul une sanction ?",
+   "fondement": "Discipline, art. 6, al. 4"
+  },
+  {
+   "id": "M32-Q04",
+   "tranche": "toutes",
+   "question": "Une affaire d'atteinte à un mineur doit-elle être instruite ?",
+   "fondement": "Discipline, art. 33, al. 1"
+  },
+  {
+   "id": "M32-Q05",
+   "tranche": "toutes",
+   "question": "Le chargé d'instruction siège-t-il dans la formation de jugement ?",
+   "fondement": "Discipline, art. 28, al. 2"
+  }
+ ]
+}

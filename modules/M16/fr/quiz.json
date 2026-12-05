@@ -1,0 +1,24 @@
+{
+ "code": "M16",
+ "langue": "fr",
+ "questions": [
+  {
+   "id": "M16-Q01",
+   "tranche": "toutes",
+   "question": "L'entraîneur peut-il délivrer un grade DAN ?",
+   "fondement": "Clubs, art. 13, al. 3"
+  },
+  {
+   "id": "M16-Q02",
+   "tranche": "toutes",
+   "question": "Tous les combien produire l'extrait de casier judiciaire ?",
+   "fondement": "Protection, art. 9, al. 2"
+  },
+  {
+   "id": "M16-Q03",
+   "tranche": "toutes",
+   "question": "Un entraîneur peut-il utiliser son compte personnel pour écrire à un athlète de 15 ans ?",
+   "fondement": "Protection, art. 13, al. 1"
+  }
+ ]
+}

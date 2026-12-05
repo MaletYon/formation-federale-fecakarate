@@ -1,0 +1,36 @@
+{
+ "code": "M23",
+ "langue": "fr",
+ "questions": [
+  {
+   "id": "M23-Q01",
+   "tranche": "toutes",
+   "question": "Le jour de sa compétition, une ligue peut-elle payer 60 000 FCFA en espèces à un prestataire ?",
+   "fondement": "Financier, art. 26, al. 4"
+  },
+  {
+   "id": "M23-Q02",
+   "tranche": "toutes",
+   "question": "Dans quel délai le régisseur rend-il compte ?",
+   "fondement": "Financier, art. 26, al. 3"
+  },
+  {
+   "id": "M23-Q03",
+   "tranche": "toutes",
+   "question": "Que remet-on à chaque bénéficiaire payé en espèces ?",
+   "fondement": "Financier, art. 26, al. 4"
+  },
+  {
+   "id": "M23-Q04",
+   "tranche": "toutes",
+   "question": "Le régisseur qui manie une subvention publique en répond-il personnellement ?",
+   "fondement": "Financier, art. 10, al. 4"
+  },
+  {
+   "id": "M23-Q05",
+   "tranche": "toutes",
+   "question": "Comment se fixe le plafond de caisse d'une ligue ?",
+   "fondement": "Financier, annexe 3"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+_reprise/
+a_supprimer/
+videos/_sources/
+**/corrige/
+**/reponses/
+**/*_reponses.json
+acces/
+credential.txt
+*.aux
+*.log
+*.out
+*.toc
+# Le programme complet contient l'amorce des quiz avec réponses : il reste privé.
+programme/fr/*.md
+programme/fr/*.pdf
+programme/fr/*.docx
+programme/en/*.md
+programme/en/*.pdf
+programme/en/*.docx

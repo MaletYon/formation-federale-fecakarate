@@ -1,0 +1,36 @@
+{
+ "code": "M29",
+ "langue": "fr",
+ "questions": [
+  {
+   "id": "M29-Q01",
+   "tranche": "toutes",
+   "question": "Sur quel fondement agit l'organe de transition avant l'entrée en vigueur des Statuts ?",
+   "fondement": "Statuts, art. 96, al. 1"
+  },
+  {
+   "id": "M29-Q02",
+   "tranche": "toutes",
+   "question": "Le collège de contrôle comprend-il les commissaires aux comptes ?",
+   "fondement": "Statuts, art. 96, al. 3"
+  },
+  {
+   "id": "M29-Q03",
+   "tranche": "toutes",
+   "question": "Qui prononce une mesure conservatoire de protection pendant la transition ?",
+   "fondement": "Protection, art. 24, al. 1"
+  },
+  {
+   "id": "M29-Q04",
+   "tranche": "toutes",
+   "question": "Jusqu'à quand siège l'organe de transition ?",
+   "fondement": "Statuts, art. 96, al. 1"
+  },
+  {
+   "id": "M29-Q05",
+   "tranche": "toutes",
+   "question": "Le membre d'un organe de transition paie-t-il sa licence ?",
+   "fondement": "Statuts, art. 13, al. 2"
+  }
+ ]
+}

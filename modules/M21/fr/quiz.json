@@ -1,0 +1,36 @@
+{
+ "code": "M21",
+ "langue": "fr",
+ "questions": [
+  {
+   "id": "M21-Q01",
+   "tranche": "toutes",
+   "question": "Le délégué peut-il exclure un coach violent de la compétition ?",
+   "fondement": "Compétitions, art. 7, al. 4"
+  },
+  {
+   "id": "M21-Q02",
+   "tranche": "toutes",
+   "question": "Le médecin n'est pas arrivé. Que fait le délégué ?",
+   "fondement": "Compétitions, art. 7, al. 3"
+  },
+  {
+   "id": "M21-Q03",
+   "tranche": "toutes",
+   "question": "Un athlète est soupçonné de commotion. Faut-il une certitude pour le retirer ?",
+   "fondement": "Compétitions, art. 15, al. 1"
+  },
+  {
+   "id": "M21-Q04",
+   "tranche": "toutes",
+   "question": "Dans quel délai le délégué remet-il son rapport ?",
+   "fondement": "Compétitions, art. 7, al. 5"
+  },
+  {
+   "id": "M21-Q05",
+   "tranche": "toutes",
+   "question": "Qui désigne le délégué d'une compétition de ligue ?",
+   "fondement": "Compétitions, art. 7, al. 2"
+  }
+ ]
+}

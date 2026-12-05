@@ -1,0 +1,24 @@
+{
+ "code": "M15",
+ "langue": "fr",
+ "questions": [
+  {
+   "id": "M15-Q01",
+   "tranche": "toutes",
+   "question": "Les fonds du club peuvent-ils être sur un compte personnel ?",
+   "fondement": "Clubs, art. 17, al. 1"
+  },
+  {
+   "id": "M15-Q02",
+   "tranche": "toutes",
+   "question": "Dans quel délai le club reverse-t-il une licence encaissée ?",
+   "fondement": "Licences, art. 24, al. 4"
+  },
+  {
+   "id": "M15-Q03",
+   "tranche": "toutes",
+   "question": "Seuil de double signature par défaut ?",
+   "fondement": "Clubs, art. 17, al. 3"
+  }
+ ]
+}

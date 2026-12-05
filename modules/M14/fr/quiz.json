@@ -1,0 +1,24 @@
+{
+ "code": "M14",
+ "langue": "fr",
+ "questions": [
+  {
+   "id": "M14-Q01",
+   "tranche": "toutes",
+   "question": "Quelle part au moins pour les résultats et le classement dans la sélection ?",
+   "fondement": "Compétitions, art. 23, al. 2"
+  },
+  {
+   "id": "M14-Q02",
+   "tranche": "toutes",
+   "question": "Le DTN peut-il substituer un athlète à un autre ?",
+   "fondement": "Compétitions, art. 24, al. 2"
+  },
+  {
+   "id": "M14-Q03",
+   "tranche": "toutes",
+   "question": "Peut-on demander de l'argent contre une sélection ?",
+   "fondement": "Compétitions, art. 26, al. 1"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "code": "M22",
+ "langue": "fr",
+ "questions": [
+  {
+   "id": "M22-Q01",
+   "tranche": "toutes",
+   "question": "L'organisateur remet au chef de délégation une prime pour un athlète. Peut-il en garder une part pour les frais ?",
+   "fondement": "Financier, art. 22, al. 2"
+  },
+  {
+   "id": "M22-Q02",
+   "tranche": "toutes",
+   "question": "Dans quel délai rendre compte des fonds de la mission ?",
+   "fondement": "Financier, art. 22, al. 3"
+  },
+  {
+   "id": "M22-Q03",
+   "tranche": "toutes",
+   "question": "Une athlète de 19 ans part. Faut-il une autorisation de son représentant ?",
+   "fondement": "Compétitions, art. 27, al. 2"
+  },
+  {
+   "id": "M22-Q04",
+   "tranche": "toutes",
+   "question": "Combien d'adultes au moins pour une délégation avec des mineurs ?",
+   "fondement": "Protection, art. 12, al. 2"
+  },
+  {
+   "id": "M22-Q05",
+   "tranche": "toutes",
+   "question": "À qui va le rapport de mission ?",
+   "fondement": "DTN, art. 21, al. 3"
+  }
+ ]
+}

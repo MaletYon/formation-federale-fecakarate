@@ -1,0 +1,36 @@
+{
+ "code": "M30",
+ "langue": "fr",
+ "questions": [
+  {
+   "id": "M30-Q01",
+   "tranche": "toutes",
+   "question": "Combien de temps dure le mandat ?",
+   "fondement": "Statuts, art. 65, al. 4"
+  },
+  {
+   "id": "M30-Q02",
+   "tranche": "toutes",
+   "question": "L'administrateur peut-il être candidat à l'élection qui suit ?",
+   "fondement": "Statuts, art. 65, al. 2"
+  },
+  {
+   "id": "M30-Q03",
+   "tranche": "toutes",
+   "question": "Dans quel délai convoquer l'AG de l'organe ?",
+   "fondement": "Statuts, art. 65, al. 3"
+  },
+  {
+   "id": "M30-Q04",
+   "tranche": "toutes",
+   "question": "Peut-il suspendre l'affiliation d'un club ?",
+   "fondement": "Statuts, art. 65, al. 3"
+  },
+  {
+   "id": "M30-Q05",
+   "tranche": "toutes",
+   "question": "À qui rend-il compte ?",
+   "fondement": "Statuts, art. 65, al. 5"
+  }
+ ]
+}

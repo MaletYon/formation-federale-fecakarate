@@ -1,0 +1,24 @@
+{
+ "code": "M10",
+ "langue": "fr",
+ "questions": [
+  {
+   "id": "M10-Q01",
+   "tranche": "toutes",
+   "question": "Quelles listes versent une caution ?",
+   "fondement": "Électoral, art. 20, al. 1"
+  },
+  {
+   "id": "M10-Q02",
+   "tranche": "toutes",
+   "question": "Quelle part de chaque sexe sur une liste à un organe collégial ?",
+   "fondement": "Statuts, art. 5, al. 3"
+  },
+  {
+   "id": "M10-Q03",
+   "tranche": "toutes",
+   "question": "Le dépouillement est-il public ?",
+   "fondement": "Électoral, art. 32, al. 1"
+  }
+ ]
+}

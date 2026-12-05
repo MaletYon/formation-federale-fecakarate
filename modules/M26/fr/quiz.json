@@ -1,0 +1,36 @@
+{
+ "code": "M26",
+ "langue": "fr",
+ "questions": [
+  {
+   "id": "M26-Q01",
+   "tranche": "toutes",
+   "question": "Un membre de la commission des grades examine le dossier d'un élève de son club. Que fait-il ?",
+   "fondement": "Commissions, art. 7, al. 2"
+  },
+  {
+   "id": "M26-Q02",
+   "tranche": "toutes",
+   "question": "À combien de commissions permanentes peut-on appartenir ?",
+   "fondement": "Commissions, art. 11, al. 1"
+  },
+  {
+   "id": "M26-Q03",
+   "tranche": "toutes",
+   "question": "L'organe de rattachement rejette une proposition. Doit-il motiver ?",
+   "fondement": "Commissions, art. 20"
+  },
+  {
+   "id": "M26-Q04",
+   "tranche": "toutes",
+   "question": "Dans quel délai remettre le rapport annuel ?",
+   "fondement": "Commissions, art. 21, al. 1"
+  },
+  {
+   "id": "M26-Q05",
+   "tranche": "toutes",
+   "question": "Où consigner une déclaration de conflit d'intérêts ?",
+   "fondement": "Commissions, art. 13, al. 4"
+  }
+ ]
+}

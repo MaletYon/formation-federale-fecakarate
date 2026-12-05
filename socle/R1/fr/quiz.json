@@ -1,0 +1,30 @@
+{
+ "code": "R1",
+ "langue": "fr",
+ "questions": [
+  {
+   "id": "R1-Q01",
+   "tranche": "toutes",
+   "question": "Un parent vous confie un soupçon. Devez-vous enquêter avant de transmettre ?",
+   "fondement": "Protection, art. 17, al. 3"
+  },
+  {
+   "id": "R1-Q02",
+   "tranche": "toutes",
+   "question": "Le président de ligue peut-il suspendre un entraîneur mis en cause ?",
+   "fondement": "Statuts, art. 43, al. 1"
+  },
+  {
+   "id": "R1-Q03",
+   "tranche": "toutes",
+   "question": "Le défaut de signalement est-il un manquement grave ?",
+   "fondement": "Protection, art. 15, al. 2"
+  },
+  {
+   "id": "R1-Q04",
+   "tranche": "toutes",
+   "question": "Que fait le club en cas de danger immédiat, avant toute décision ?",
+   "fondement": "Protection, art. 24, al. 2"
+  }
+ ]
+}

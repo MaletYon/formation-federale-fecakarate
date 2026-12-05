@@ -1,0 +1,30 @@
+{
+ "code": "R3",
+ "langue": "fr",
+ "questions": [
+  {
+   "id": "R3-Q01",
+   "tranche": "toutes",
+   "question": "Un membre de bureau de ligue peut-il parier sur un match de football où joue un club omnisports de son ressort ?",
+   "fondement": "Manipulations, art. 6, al. 5"
+  },
+  {
+   "id": "R3-Q02",
+   "tranche": "toutes",
+   "question": "Un parent offre un bouquet de faible valeur à un juge après un passage de grade. Que fait le juge ?",
+   "fondement": "Manipulations, art. 15, al. 2"
+  },
+  {
+   "id": "R3-Q03",
+   "tranche": "toutes",
+   "question": "Refuser de répondre à l'enquêteur intégrité est-il une violation ?",
+   "fondement": "Manipulations, art. 11"
+  },
+  {
+   "id": "R3-Q04",
+   "tranche": "toutes",
+   "question": "Où signaler une approche qui vise le président du CA ?",
+   "fondement": "Manipulations, art. 20, al. 3"
+  }
+ ]
+}

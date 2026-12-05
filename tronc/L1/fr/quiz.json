@@ -1,0 +1,54 @@
+{
+ "code": "L1",
+ "langue": "fr",
+ "questions": [
+  {
+   "id": "L1-Q01",
+   "tranche": "toutes",
+   "question": "Quel est l'organe suprême de la Fédération ?",
+   "fondement": "Statuts, art. 19"
+  },
+  {
+   "id": "L1-Q02",
+   "tranche": "toutes",
+   "question": "Un règlement du CA contredit les Statuts. Que vaut-il ?",
+   "fondement": "Statuts, art. 7, al. 2"
+  },
+  {
+   "id": "L1-Q03",
+   "tranche": "toutes",
+   "question": "Quelles sont les langues officielles de la Fédération ?",
+   "fondement": "Statuts, art. 6, al. 1"
+  },
+  {
+   "id": "L1-Q04",
+   "tranche": "toutes",
+   "question": "Qui rend la justice fédérale ?",
+   "fondement": "Statuts, art. 41, al. 1"
+  },
+  {
+   "id": "L1-Q05",
+   "tranche": "+ 21 ans",
+   "question": "Peut-on être élu au CA sans licence active ?",
+   "fondement": "Statuts, art. 71, al. 1"
+  },
+  {
+   "id": "L1-Q06",
+   "tranche": "18-21 ans",
+   "question": "À quelles fonctions peut-on être candidat dès 18 ans ?",
+   "fondement": "Statuts, art. 71, al. 1"
+  },
+  {
+   "id": "L1-Q07",
+   "tranche": "15-18 ans",
+   "question": "À partir de quel âge vote-t-on pour la commission des athlètes ?",
+   "fondement": "Statuts, art. 49, al. 3"
+  },
+  {
+   "id": "L1-Q08",
+   "tranche": "- 15 ans",
+   "question": "Dans quoi ton club est-il rangé ?",
+   "fondement": "Statuts, art. 9, al. 1"
+  }
+ ]
+}
