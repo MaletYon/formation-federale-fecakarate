@@ -1,0 +1,36 @@
+{
+ "code": "M29",
+ "langue": "en",
+ "questions": [
+  {
+   "id": "M29-Q01",
+   "tranche": "toutes",
+   "question": "On what basis does the transitional body act before the Statutes enter into force?",
+   "fondement": "Statutes, art. 96, para. 1"
+  },
+  {
+   "id": "M29-Q02",
+   "tranche": "toutes",
+   "question": "Does the audit panel include the statutory auditors?",
+   "fondement": "Statutes, art. 96, para. 3"
+  },
+  {
+   "id": "M29-Q03",
+   "tranche": "toutes",
+   "question": "Who orders a safeguarding interim measure during the transition?",
+   "fondement": "Safeguarding, art. 24, para. 1"
+  },
+  {
+   "id": "M29-Q04",
+   "tranche": "toutes",
+   "question": "Until when does the transitional body sit?",
+   "fondement": "Statutes, art. 96, para. 1"
+  },
+  {
+   "id": "M29-Q05",
+   "tranche": "toutes",
+   "question": "Does a member of a transitional body pay for his licence?",
+   "fondement": "Statutes, art. 13, para. 2"
+  }
+ ]
+}

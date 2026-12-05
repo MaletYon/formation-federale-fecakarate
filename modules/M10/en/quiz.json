@@ -1,0 +1,24 @@
+{
+ "code": "M10",
+ "langue": "en",
+ "questions": [
+  {
+   "id": "M10-Q01",
+   "tranche": "toutes",
+   "question": "Which lists pay a deposit?",
+   "fondement": "Electoral, art. 20, para. 1"
+  },
+  {
+   "id": "M10-Q02",
+   "tranche": "toutes",
+   "question": "What share of each sex on a list for a collegial body?",
+   "fondement": "Statutes, art. 5, para. 3"
+  },
+  {
+   "id": "M10-Q03",
+   "tranche": "toutes",
+   "question": "Is the count public?",
+   "fondement": "Electoral, art. 32, para. 1"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "code": "M15",
+ "langue": "en",
+ "questions": [
+  {
+   "id": "M15-Q01",
+   "tranche": "toutes",
+   "question": "May the club's funds be held in a personal account?",
+   "fondement": "Clubs, art. 17, para. 1"
+  },
+  {
+   "id": "M15-Q02",
+   "tranche": "toutes",
+   "question": "Within what time does the club pass on a licence fee it has collected?",
+   "fondement": "Licensing, art. 24, para. 4"
+  },
+  {
+   "id": "M15-Q03",
+   "tranche": "toutes",
+   "question": "Default dual-signature threshold?",
+   "fondement": "Clubs, art. 17, para. 3"
+  }
+ ]
+}

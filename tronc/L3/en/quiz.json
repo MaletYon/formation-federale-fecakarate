@@ -1,0 +1,54 @@
+{
+ "code": "L3",
+ "langue": "en",
+ "questions": [
+  {
+   "id": "L3-Q01",
+   "tranche": "toutes",
+   "question": "Your licence is inactive. Can you challenge a decision that concerns you?",
+   "fondement": "Statutes, art. 15, para. 1"
+  },
+  {
+   "id": "L3-Q02",
+   "tranche": "toutes",
+   "question": "Threatening a referee is what kind of offence?",
+   "fondement": "Statutes, art. 42, para. 2"
+  },
+  {
+   "id": "L3-Q03",
+   "tranche": "toutes",
+   "question": "How many days before the hearing must you be summoned, except in urgency?",
+   "fondement": "Discipline, art. 35, para. 1"
+  },
+  {
+   "id": "L3-Q04",
+   "tranche": "toutes",
+   "question": "Is politely criticising a decision of the Federation an offence?",
+   "fondement": "Ethics, art. 27, para. 3"
+  },
+  {
+   "id": "L3-Q05",
+   "tranche": "+21",
+   "question": "May you be represented by a lawyer before the chamber?",
+   "fondement": "Discipline, art. 35, para. 2"
+  },
+  {
+   "id": "L3-Q06",
+   "tranche": "18-21",
+   "question": "At 20, who brings your internal appeal?",
+   "fondement": "Statutes, art. 8, f"
+  },
+  {
+   "id": "L3-Q07",
+   "tranche": "15-18",
+   "question": "At 16, is the decision sanctioning you published under your name?",
+   "fondement": "Statutes, art. 41, para. 4"
+  },
+  {
+   "id": "L3-Q08",
+   "tranche": "-15",
+   "question": "Is lying about your weight at the weigh-in allowed?",
+   "fondement": "Ethics, art. 19, para. 2"
+  }
+ ]
+}

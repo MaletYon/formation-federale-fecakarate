@@ -1,0 +1,54 @@
+{
+ "code": "L1",
+ "langue": "en",
+ "questions": [
+  {
+   "id": "L1-Q01",
+   "tranche": "toutes",
+   "question": "What is the supreme body of the Federation?",
+   "fondement": "Statutes, art. 19"
+  },
+  {
+   "id": "L1-Q02",
+   "tranche": "toutes",
+   "question": "A rule of the Board of Directors contradicts the Statutes. What is it worth?",
+   "fondement": "Statutes, art. 7, para. 2"
+  },
+  {
+   "id": "L1-Q03",
+   "tranche": "toutes",
+   "question": "What are the official languages of the Federation?",
+   "fondement": "Statutes, art. 6, para. 1"
+  },
+  {
+   "id": "L1-Q04",
+   "tranche": "toutes",
+   "question": "Who administers federal justice?",
+   "fondement": "Statutes, art. 41, para. 1"
+  },
+  {
+   "id": "L1-Q05",
+   "tranche": "+21",
+   "question": "Can one be elected to the Board of Directors without an active licence?",
+   "fondement": "Statutes, art. 71, para. 1"
+  },
+  {
+   "id": "L1-Q06",
+   "tranche": "18-21",
+   "question": "Which offices can one stand for from the age of 18?",
+   "fondement": "Statutes, art. 71, para. 1"
+  },
+  {
+   "id": "L1-Q07",
+   "tranche": "15-18",
+   "question": "From what age can one vote for the Athletes' Commission?",
+   "fondement": "Statutes, art. 49, para. 3"
+  },
+  {
+   "id": "L1-Q08",
+   "tranche": "-15",
+   "question": "What is your club part of?",
+   "fondement": "Statutes, art. 9, para. 1"
+  }
+ ]
+}

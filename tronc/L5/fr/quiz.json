@@ -28,25 +28,25 @@
   },
   {
    "id": "L5-Q05",
-   "tranche": "+ 21 ans",
+   "tranche": "+21",
    "question": "Peux-tu partir en compétition internationale sans action d'éducation reconnue ?",
    "fondement": "Antidopage, art. 26"
   },
   {
    "id": "L5-Q06",
-   "tranche": "18-21 ans",
+   "tranche": "18-21",
    "question": "À 19 ans, qui signe ton acceptation écrite ?",
    "fondement": "Antidopage, art. 15, al. 2"
   },
   {
    "id": "L5-Q07",
-   "tranche": "15-18 ans",
+   "tranche": "15-18",
    "question": "Peut-on te donner un médicament sans l'accord de ton représentant ?",
    "fondement": "Antidopage, art. 18, al. 4"
   },
   {
    "id": "L5-Q08",
-   "tranche": "- 15 ans",
+   "tranche": "-15",
    "question": "À partir de quel âge signes-tu aussi l'acceptation ?",
    "fondement": "Antidopage, art. 15, al. 2"
   }

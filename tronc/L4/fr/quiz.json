@@ -28,25 +28,25 @@
   },
   {
    "id": "L4-Q05",
-   "tranche": "+ 21 ans",
+   "tranche": "+21",
    "question": "Tu es témoin d'un fait envers un enfant. Dois-tu avoir des preuves pour signaler ?",
    "fondement": "Protection, art. 15, al. 1"
   },
   {
    "id": "L4-Q06",
-   "tranche": "18-21 ans",
+   "tranche": "18-21",
    "question": "Ton entraîneur garde ta prime et ton passeport. Est-ce un sujet de protection ?",
    "fondement": "Protection, art. 5, al. 4"
   },
   {
    "id": "L4-Q07",
-   "tranche": "15-18 ans",
+   "tranche": "15-18",
    "question": "As-tu besoin de l'accord de tes parents pour signaler ?",
    "fondement": "Protection, art. 5, al. 3"
   },
   {
    "id": "L4-Q08",
-   "tranche": "- 15 ans",
+   "tranche": "-15",
    "question": "Un adulte peut-il rester seul avec toi dans le vestiaire fermé ?",
    "fondement": "Protection, art. 5, al. 2"
   }

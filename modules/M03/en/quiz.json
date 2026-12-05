@@ -1,0 +1,24 @@
+{
+ "code": "M03",
+ "langue": "en",
+ "questions": [
+  {
+   "id": "M03-Q01",
+   "tranche": "toutes",
+   "question": "What are the three conditions of an operational league?",
+   "fondement": "Statutes, art. 52, para. 1"
+  },
+  {
+   "id": "M03-Q02",
+   "tranche": "toutes",
+   "question": "Deadline for a regional league's transmission?",
+   "fondement": "Leagues, art. 21, para. 2"
+  },
+  {
+   "id": "M03-Q03",
+   "tranche": "toutes",
+   "question": "Within what time does a commission hand in its report?",
+   "fondement": "Commissions, art. 21, para. 1"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "code": "M04",
+ "langue": "en",
+ "questions": [
+  {
+   "id": "M04-Q01",
+   "tranche": "toutes",
+   "question": "Who keeps the national register?",
+   "fondement": "Statutes, art. 83, para. 1"
+  },
+  {
+   "id": "M04-Q02",
+   "tranche": "toutes",
+   "question": "To whom should a suspected data breach be reported?",
+   "fondement": "Data, art. 24, para. 1"
+  },
+  {
+   "id": "M04-Q03",
+   "tranche": "toutes",
+   "question": "Does an officer who accesses other people's data need two-factor authentication?",
+   "fondement": "Licensing, art. 27, para. 3"
+  }
+ ]
+}

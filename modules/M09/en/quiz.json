@@ -1,0 +1,24 @@
+{
+ "code": "M09",
+ "langue": "en",
+ "questions": [
+  {
+   "id": "M09-Q01",
+   "tranche": "toutes",
+   "question": "Who alone orders an interim measure?",
+   "fondement": "Statutes, art. 43, para. 1"
+  },
+  {
+   "id": "M09-Q02",
+   "tranche": "toutes",
+   "question": "Notice period for a summons, except in urgency?",
+   "fondement": "Discipline, art. 35, para. 1"
+  },
+  {
+   "id": "M09-Q03",
+   "tranche": "toutes",
+   "question": "Does mediation exist in disciplinary matters?",
+   "fondement": "Chambers, art. 32, para. 2"
+  }
+ ]
+}

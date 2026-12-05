@@ -1,0 +1,36 @@
+{
+ "code": "M28",
+ "langue": "en",
+ "questions": [
+  {
+   "id": "M28-Q01",
+   "tranche": "toutes",
+   "question": "Can a style organisation issue a 3rd DAN recognised by the Federation?",
+   "fondement": "Diaspora, art. 2, para. 3"
+  },
+  {
+   "id": "M28-Q02",
+   "tranche": "toutes",
+   "question": "What does the Board's silence after ninety days on an agreement application mean?",
+   "fondement": "Diaspora, art. 5, para. 3"
+  },
+  {
+   "id": "M28-Q03",
+   "tranche": "toutes",
+   "question": "Can a diaspora group organise a grading abroad?",
+   "fondement": "Diaspora, art. 16, para. 3"
+  },
+  {
+   "id": "M28-Q04",
+   "tranche": "toutes",
+   "question": "Does the technical style representative have authority over clubs?",
+   "fondement": "Diaspora, art. 8, para. 2"
+  },
+  {
+   "id": "M28-Q05",
+   "tranche": "toutes",
+   "question": "Which office requires the nationality of the country?",
+   "fondement": "Diaspora, art. 12, para. 2"
+  }
+ ]
+}

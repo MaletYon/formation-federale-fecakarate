@@ -1,0 +1,36 @@
+{
+ "code": "M32",
+ "langue": "en",
+ "questions": [
+  {
+   "id": "M32-Q01",
+   "tranche": "toutes",
+   "question": "Does the investigating officer propose a sanction?",
+   "fondement": "Discipline, art. 28, para. 3"
+  },
+  {
+   "id": "M32-Q02",
+   "tranche": "toutes",
+   "question": "Within what time is the report handed in?",
+   "fondement": "Discipline, art. 33, para. 2"
+  },
+  {
+   "id": "M32-Q03",
+   "tranche": "toutes",
+   "question": "Can an anonymous report alone ground a sanction?",
+   "fondement": "Discipline, art. 6, para. 4"
+  },
+  {
+   "id": "M32-Q04",
+   "tranche": "toutes",
+   "question": "Must a case of harm to a minor be investigated?",
+   "fondement": "Discipline, art. 33, para. 1"
+  },
+  {
+   "id": "M32-Q05",
+   "tranche": "toutes",
+   "question": "Does the investigating officer sit on the trial panel?",
+   "fondement": "Discipline, art. 28, para. 2"
+  }
+ ]
+}

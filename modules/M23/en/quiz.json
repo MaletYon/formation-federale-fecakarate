@@ -1,0 +1,36 @@
+{
+ "code": "M23",
+ "langue": "en",
+ "questions": [
+  {
+   "id": "M23-Q01",
+   "tranche": "toutes",
+   "question": "On the day of its competition, may a league pay 60,000 FCFA in cash to a supplier?",
+   "fondement": "Financial, art. 26, para. 4"
+  },
+  {
+   "id": "M23-Q02",
+   "tranche": "toutes",
+   "question": "Within what time does the administrator report?",
+   "fondement": "Financial, art. 26, para. 3"
+  },
+  {
+   "id": "M23-Q03",
+   "tranche": "toutes",
+   "question": "What is given to each payee paid in cash?",
+   "fondement": "Financial, art. 26, para. 4"
+  },
+  {
+   "id": "M23-Q04",
+   "tranche": "toutes",
+   "question": "Does an administrator handling a public grant answer for it personally?",
+   "fondement": "Financial, art. 10, para. 4"
+  },
+  {
+   "id": "M23-Q05",
+   "tranche": "toutes",
+   "question": "How is a league's cash ceiling set?",
+   "fondement": "Financial, annex 3"
+  }
+ ]
+}

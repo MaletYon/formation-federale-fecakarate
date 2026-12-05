@@ -1,0 +1,54 @@
+{
+ "code": "L4",
+ "langue": "en",
+ "questions": [
+  {
+   "id": "L4-Q01",
+   "tranche": "toutes",
+   "question": "A coach writes to you privately on your personal messaging app when you are 16. Is that allowed?",
+   "fondement": "Safeguarding, art. 10, para. 1"
+  },
+  {
+   "id": "L4-Q02",
+   "tranche": "toutes",
+   "question": "To whom should a report be addressed?",
+   "fondement": "Safeguarding, art. 17, para. 1"
+  },
+  {
+   "id": "L4-Q03",
+   "tranche": "toutes",
+   "question": "Can you report without giving your name?",
+   "fondement": "Safeguarding, art. 17, para. 4"
+  },
+  {
+   "id": "L4-Q04",
+   "tranche": "toutes",
+   "question": "A friend is in immediate danger. What do you do first?",
+   "fondement": "Safeguarding, art. 16"
+  },
+  {
+   "id": "L4-Q05",
+   "tranche": "+21",
+   "question": "You witness something done to a child. Do you need evidence to report?",
+   "fondement": "Safeguarding, art. 15, para. 1"
+  },
+  {
+   "id": "L4-Q06",
+   "tranche": "18-21",
+   "question": "Your coach keeps your bonus and your passport. Is that a safeguarding matter?",
+   "fondement": "Safeguarding, art. 5, para. 4"
+  },
+  {
+   "id": "L4-Q07",
+   "tranche": "15-18",
+   "question": "Do you need your parents' consent to report?",
+   "fondement": "Safeguarding, art. 5, para. 3"
+  },
+  {
+   "id": "L4-Q08",
+   "tranche": "-15",
+   "question": "May an adult stay alone with you in the closed changing room?",
+   "fondement": "Safeguarding, art. 5, para. 2"
+  }
+ ]
+}

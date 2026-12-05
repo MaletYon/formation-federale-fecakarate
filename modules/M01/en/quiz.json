@@ -1,0 +1,24 @@
+{
+ "code": "M01",
+ "langue": "en",
+ "questions": [
+  {
+   "id": "M01-Q01",
+   "tranche": "toutes",
+   "question": "What is a decision of the Executive Board contrary to a GA rule worth?",
+   "fondement": "Statutes, art. 7, para. 2"
+  },
+  {
+   "id": "M01-Q02",
+   "tranche": "toutes",
+   "question": "What is an active licence?",
+   "fondement": "Statutes, art. 8, d"
+  },
+  {
+   "id": "M01-Q03",
+   "tranche": "toutes",
+   "question": "Which body is higher than a regional league?",
+   "fondement": "Statutes, art. 8, g"
+  }
+ ]
+}

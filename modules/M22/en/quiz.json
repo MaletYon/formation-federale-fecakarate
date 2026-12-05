@@ -1,0 +1,36 @@
+{
+ "code": "M22",
+ "langue": "en",
+ "questions": [
+  {
+   "id": "M22-Q01",
+   "tranche": "toutes",
+   "question": "The organiser hands the head of delegation a bonus for an athlete. May he keep part of it for expenses?",
+   "fondement": "Financial, art. 22, para. 2"
+  },
+  {
+   "id": "M22-Q02",
+   "tranche": "toutes",
+   "question": "Within what time must the mission's funds be accounted for?",
+   "fondement": "Financial, art. 22, para. 3"
+  },
+  {
+   "id": "M22-Q03",
+   "tranche": "toutes",
+   "question": "A 19-year-old athlete is travelling. Is her representative's authorisation required?",
+   "fondement": "Competitions, art. 27, para. 2"
+  },
+  {
+   "id": "M22-Q04",
+   "tranche": "toutes",
+   "question": "How many adults at least for a delegation with minors?",
+   "fondement": "Safeguarding, art. 12, para. 2"
+  },
+  {
+   "id": "M22-Q05",
+   "tranche": "toutes",
+   "question": "To whom does the mission report go?",
+   "fondement": "NTD, art. 21, para. 3"
+  }
+ ]
+}

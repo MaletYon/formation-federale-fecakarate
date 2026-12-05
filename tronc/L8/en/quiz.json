@@ -1,0 +1,54 @@
+{
+ "code": "L8",
+ "langue": "en",
+ "questions": [
+  {
+   "id": "L8-Q01",
+   "tranche": "toutes",
+   "question": "You are not selected. Within what time limit can you challenge it?",
+   "fondement": "Competitions, art. 25, para. 1"
+  },
+  {
+   "id": "L8-Q02",
+   "tranche": "toutes",
+   "question": "You went to the wrong door. Do you lose your time limit?",
+   "fondement": "Statutes, art. 45, para. 3"
+  },
+  {
+   "id": "L8-Q03",
+   "tranche": "toutes",
+   "question": "How much does a disciplinary appeal cost?",
+   "fondement": "Statutes, art. 45, para. 4"
+  },
+  {
+   "id": "L8-Q04",
+   "tranche": "toutes",
+   "question": "The decision does not say how to appeal. Does time run?",
+   "fondement": "Statutes, art. 45, para. 5"
+  },
+  {
+   "id": "L8-Q05",
+   "tranche": "+21",
+   "question": "After the DRC, what is the next step for a sporting dispute?",
+   "fondement": "Statutes, art. 46, para. 1"
+  },
+  {
+   "id": "L8-Q06",
+   "tranche": "18-21",
+   "question": "At 20, do you need your representative to appeal?",
+   "fondement": "Statutes, art. 8, f"
+  },
+  {
+   "id": "L8-Q07",
+   "tranche": "15-18",
+   "question": "Who assists you in your appeal at 16?",
+   "fondement": "Statutes, art. 13, para. 5"
+  },
+  {
+   "id": "L8-Q08",
+   "tranche": "-15",
+   "question": "If an adult hurts you at the dojo, can you go to the police?",
+   "fondement": "Statutes, art. 47, para. 6"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "code": "M17",
+ "langue": "en",
+ "questions": [
+  {
+   "id": "M17-Q01",
+   "tranche": "toutes",
+   "question": "May the competition doctor have a link with an entered club?",
+   "fondement": "Competitions, art. 14, para. 2"
+  },
+  {
+   "id": "M17-Q02",
+   "tranche": "toutes",
+   "question": "Who receives the TUE application of a national-level athlete?",
+   "fondement": "Anti-Doping, art. 17, para. 1"
+  },
+  {
+   "id": "M17-Q03",
+   "tranche": "toutes",
+   "question": "Does a carer bound by confidentiality report abuse?",
+   "fondement": "Safeguarding, art. 15, para. 4"
+  }
+ ]
+}

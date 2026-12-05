@@ -1,0 +1,36 @@
+{
+ "code": "M21",
+ "langue": "en",
+ "questions": [
+  {
+   "id": "M21-Q01",
+   "tranche": "toutes",
+   "question": "Can the delegate exclude a violent coach from the competition?",
+   "fondement": "Competitions, art. 7, para. 4"
+  },
+  {
+   "id": "M21-Q02",
+   "tranche": "toutes",
+   "question": "The doctor has not arrived. What does the delegate do?",
+   "fondement": "Competitions, art. 7, para. 3"
+  },
+  {
+   "id": "M21-Q03",
+   "tranche": "toutes",
+   "question": "An athlete is suspected of concussion. Is certainty needed to withdraw him?",
+   "fondement": "Competitions, art. 15, para. 1"
+  },
+  {
+   "id": "M21-Q04",
+   "tranche": "toutes",
+   "question": "Within what time does the delegate hand in his report?",
+   "fondement": "Competitions, art. 7, para. 5"
+  },
+  {
+   "id": "M21-Q05",
+   "tranche": "toutes",
+   "question": "Who appoints the delegate for a league competition?",
+   "fondement": "Competitions, art. 7, para. 2"
+  }
+ ]
+}

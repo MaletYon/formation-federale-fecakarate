@@ -1,0 +1,24 @@
+{
+ "code": "M19",
+ "langue": "en",
+ "questions": [
+  {
+   "id": "M19-Q01",
+   "tranche": "toutes",
+   "question": "Does fear of reprisals exempt one from reporting?",
+   "fondement": "Manipulation, art. 10, para. 2"
+  },
+  {
+   "id": "M19-Q02",
+   "tranche": "toutes",
+   "question": "May an official bet on a football match of a club under his authority?",
+   "fondement": "Manipulation, art. 6, para. 5"
+  },
+  {
+   "id": "M19-Q03",
+   "tranche": "toutes",
+   "question": "To whom should an approach concerning the integrity officer be reported?",
+   "fondement": "Manipulation, art. 20, para. 3"
+  }
+ ]
+}

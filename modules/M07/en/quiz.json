@@ -1,0 +1,24 @@
+{
+ "code": "M07",
+ "langue": "en",
+ "questions": [
+  {
+   "id": "M07-Q01",
+   "tranche": "toutes",
+   "question": "To whom does an IIAC information alert go?",
+   "fondement": "IIAC, art. 26"
+  },
+  {
+   "id": "M07-Q02",
+   "tranche": "toutes",
+   "question": "What does a formal notice from the IIAC trigger?",
+   "fondement": "Statutes, art. 40, para. 3"
+  },
+  {
+   "id": "M07-Q03",
+   "tranche": "toutes",
+   "question": "When is the audit report handed to the delegates?",
+   "fondement": "Statutes, art. 40, para. 4"
+  }
+ ]
+}

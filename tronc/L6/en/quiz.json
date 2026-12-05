@@ -1,0 +1,54 @@
+{
+ "code": "L6",
+ "langue": "en",
+ "questions": [
+  {
+   "id": "L6-Q01",
+   "tranche": "toutes",
+   "question": "Can you bet on a karate championship organised abroad?",
+   "fondement": "Manipulation, art. 6, para. 1"
+  },
+  {
+   "id": "L6-Q02",
+   "tranche": "toutes",
+   "question": "Is a withdrawal for a confirmed injury manipulation?",
+   "fondement": "Manipulation, art. 7, para. 3"
+  },
+  {
+   "id": "L6-Q03",
+   "tranche": "toutes",
+   "question": "Someone asks you to lose and you refuse. Must you still report?",
+   "fondement": "Manipulation, art. 10, para. 1"
+  },
+  {
+   "id": "L6-Q04",
+   "tranche": "toutes",
+   "question": "Can you report anonymously?",
+   "fondement": "Manipulation, art. 20, para. 4"
+  },
+  {
+   "id": "L6-Q05",
+   "tranche": "+21",
+   "question": "Can you promote a karate betting site on your account?",
+   "fondement": "Manipulation, art. 6, para. 4"
+  },
+  {
+   "id": "L6-Q06",
+   "tranche": "18-21",
+   "question": "Is telling a bettor about a team-mate's hidden injury allowed?",
+   "fondement": "Manipulation, art. 9"
+  },
+  {
+   "id": "L6-Q07",
+   "tranche": "15-18",
+   "question": "An adult tells you to give way to your team-mate. Is that manipulation?",
+   "fondement": "Manipulation, art. 7, para. 2"
+  },
+  {
+   "id": "L6-Q08",
+   "tranche": "-15",
+   "question": "Are you allowed to lose a bout on purpose?",
+   "fondement": "Manipulation, art. 7, para. 2"
+  }
+ ]
+}

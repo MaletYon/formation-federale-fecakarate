@@ -1,0 +1,54 @@
+{
+ "code": "L5",
+ "langue": "en",
+ "questions": [
+  {
+   "id": "L5-Q01",
+   "tranche": "toutes",
+   "question": "Who answers for what you take?",
+   "fondement": "Anti-Doping, art. 11"
+  },
+  {
+   "id": "L5-Q02",
+   "tranche": "toutes",
+   "question": "Your coach gives you a \"natural\" powder for recovery. Is that allowed?",
+   "fondement": "Anti-Doping, art. 18, para. 1"
+  },
+  {
+   "id": "L5-Q03",
+   "tranche": "toutes",
+   "question": "To whom do you apply for a TUE if you are not an international-level athlete?",
+   "fondement": "Anti-Doping, art. 17, para. 1"
+  },
+  {
+   "id": "L5-Q04",
+   "tranche": "toutes",
+   "question": "Does the Federation keep your TUE medical file?",
+   "fondement": "Anti-Doping, art. 17, para. 2"
+  },
+  {
+   "id": "L5-Q05",
+   "tranche": "+21",
+   "question": "Can you compete abroad without a recognised education session?",
+   "fondement": "Anti-Doping, art. 26"
+  },
+  {
+   "id": "L5-Q06",
+   "tranche": "18-21",
+   "question": "At 19, who signs your written acceptance?",
+   "fondement": "Anti-Doping, art. 15, para. 2"
+  },
+  {
+   "id": "L5-Q07",
+   "tranche": "15-18",
+   "question": "May someone give you a medicine without your representative's consent?",
+   "fondement": "Anti-Doping, art. 18, para. 4"
+  },
+  {
+   "id": "L5-Q08",
+   "tranche": "-15",
+   "question": "From what age do you also sign the acceptance?",
+   "fondement": "Anti-Doping, art. 15, para. 2"
+  }
+ ]
+}

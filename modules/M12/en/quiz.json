@@ -1,0 +1,24 @@
+{
+ "code": "M12",
+ "langue": "en",
+ "questions": [
+  {
+   "id": "M12-Q01",
+   "tranche": "toutes",
+   "question": "How many days before the competition are officials appointed?",
+   "fondement": "Refereeing, art. 12, para. 1"
+  },
+  {
+   "id": "M12-Q02",
+   "tranche": "toutes",
+   "question": "A link appears during the competition. What does the official do?",
+   "fondement": "Refereeing, art. 14, para. 1"
+  },
+  {
+   "id": "M12-Q03",
+   "tranche": "toutes",
+   "question": "A parent offers a gift to a judge. What does the judge do?",
+   "fondement": "Manipulation, art. 15"
+  }
+ ]
+}

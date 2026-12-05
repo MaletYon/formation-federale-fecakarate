@@ -1,0 +1,30 @@
+{
+ "code": "R2",
+ "langue": "en",
+ "questions": [
+  {
+   "id": "R2-Q01",
+   "tranche": "toutes",
+   "question": "A sponsor offers supplements to the club. May they be handed out?",
+   "fondement": "Anti-Doping, art. 18, para. 2"
+  },
+  {
+   "id": "R2-Q02",
+   "tranche": "toutes",
+   "question": "To whom should a suspicion concerning a member of the Executive Board be reported?",
+   "fondement": "Anti-Doping, art. 19, para. 5"
+  },
+  {
+   "id": "R2-Q03",
+   "tranche": "toutes",
+   "question": "May an athlete be entered without a valid written acceptance?",
+   "fondement": "Anti-Doping, art. 15, para. 5"
+  },
+  {
+   "id": "R2-Q04",
+   "tranche": "toutes",
+   "question": "Must an officer inform the NADO of a decision made against him?",
+   "fondement": "Anti-Doping, art. 13, para. 1"
+  }
+ ]
+}

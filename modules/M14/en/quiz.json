@@ -1,0 +1,24 @@
+{
+ "code": "M14",
+ "langue": "en",
+ "questions": [
+  {
+   "id": "M14-Q01",
+   "tranche": "toutes",
+   "question": "What minimum share for results and ranking in selection?",
+   "fondement": "Competitions, art. 23, para. 2"
+  },
+  {
+   "id": "M14-Q02",
+   "tranche": "toutes",
+   "question": "May the National Technical Director substitute one athlete for another?",
+   "fondement": "Competitions, art. 24, para. 2"
+  },
+  {
+   "id": "M14-Q03",
+   "tranche": "toutes",
+   "question": "May money be demanded in return for selection?",
+   "fondement": "Competitions, art. 26, para. 1"
+  }
+ ]
+}

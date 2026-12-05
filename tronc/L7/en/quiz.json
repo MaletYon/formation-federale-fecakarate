@@ -1,0 +1,54 @@
+{
+ "code": "L7",
+ "langue": "en",
+ "questions": [
+  {
+   "id": "L7-Q01",
+   "tranche": "toutes",
+   "question": "Your licence is inactive. Can you request access to your data?",
+   "fondement": "Data, art. 19"
+  },
+  {
+   "id": "L7-Q02",
+   "tranche": "toutes",
+   "question": "What does the Federation publish after a competition?",
+   "fondement": "Data, art. 16, para. 1"
+  },
+  {
+   "id": "L7-Q03",
+   "tranche": "toutes",
+   "question": "Can you withdraw your consent to the use of your image?",
+   "fondement": "Data, art. 16, para. 3"
+  },
+  {
+   "id": "L7-Q04",
+   "tranche": "toutes",
+   "question": "How much does an access request cost?",
+   "fondement": "Data, art. 20, para. 4"
+  },
+  {
+   "id": "L7-Q05",
+   "tranche": "+21",
+   "question": "Who can see your anti-doping file?",
+   "fondement": "Statutes, art. 84, para. 4"
+  },
+  {
+   "id": "L7-Q06",
+   "tranche": "18-21",
+   "question": "At 19, who gives your consent?",
+   "fondement": "Data, art. 12, para. 2"
+  },
+  {
+   "id": "L7-Q07",
+   "tranche": "15-18",
+   "question": "Can your phone number be published?",
+   "fondement": "Data, art. 12, para. 5"
+  },
+  {
+   "id": "L7-Q08",
+   "tranche": "-15",
+   "question": "Can you be photographed at the weigh-in?",
+   "fondement": "Data, art. 16, para. 4"
+  }
+ ]
+}

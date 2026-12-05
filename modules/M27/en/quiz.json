@@ -1,0 +1,36 @@
+{
+ "code": "M27",
+ "langue": "en",
+ "questions": [
+  {
+   "id": "M27-Q01",
+   "tranche": "toutes",
+   "question": "From what age is one eligible for the Athletes' Commission?",
+   "fondement": "Electoral, art. 36, para. 2"
+  },
+  {
+   "id": "M27-Q02",
+   "tranche": "toutes",
+   "question": "What minimum share of women in the commission?",
+   "fondement": "Statutes, art. 49, para. 3"
+  },
+  {
+   "id": "M27-Q03",
+   "tranche": "toutes",
+   "question": "Can the Board of Directors abolish the Athletes' Commission?",
+   "fondement": "Commissions, art. 28, para. 1"
+  },
+  {
+   "id": "M27-Q04",
+   "tranche": "toutes",
+   "question": "How many representatives to the GA does it elect?",
+   "fondement": "Electoral, art. 36, para. 4"
+  },
+  {
+   "id": "M27-Q05",
+   "tranche": "toutes",
+   "question": "On what must it be consulted?",
+   "fondement": "Commissions, art. 5"
+  }
+ ]
+}

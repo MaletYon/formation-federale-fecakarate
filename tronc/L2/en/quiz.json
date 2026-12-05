@@ -1,0 +1,54 @@
+{
+ "code": "L2",
+ "langue": "en",
+ "questions": [
+  {
+   "id": "L2-Q01",
+   "tranche": "toutes",
+   "question": "Your licence was active on 31 December and you have not yet paid on 20 January. Can you compete?",
+   "fondement": "Statutes, art. 14, para. 1"
+  },
+  {
+   "id": "L2-Q02",
+   "tranche": "toutes",
+   "question": "You paid your club, which did not pass the money on. Are you barred from competing?",
+   "fondement": "Statutes, art. 14, para. 3"
+  },
+  {
+   "id": "L2-Q03",
+   "tranche": "toutes",
+   "question": "A stranger sends you an account number \"of the Federation\" by message. What do you do?",
+   "fondement": "Licensing, art. 24, para. 3"
+  },
+  {
+   "id": "L2-Q04",
+   "tranche": "toutes",
+   "question": "Your former club demands a fee to let you go. Is that allowed?",
+   "fondement": "Licensing, art. 30, para. 4"
+  },
+  {
+   "id": "L2-Q05",
+   "tranche": "+21",
+   "question": "How many seasons without payment end membership?",
+   "fondement": "Statutes, art. 16, para. 2"
+  },
+  {
+   "id": "L2-Q06",
+   "tranche": "18-21",
+   "question": "At 19, who signs your request to change club?",
+   "fondement": "Statutes, art. 8, f"
+  },
+  {
+   "id": "L2-Q07",
+   "tranche": "15-18",
+   "question": "At 16, who signs your licence application?",
+   "fondement": "Licensing, art. 14, para. 3"
+  },
+  {
+   "id": "L2-Q08",
+   "tranche": "-15",
+   "question": "Who keeps the password to your account?",
+   "fondement": "Licensing, art. 27, para. 5"
+  }
+ ]
+}

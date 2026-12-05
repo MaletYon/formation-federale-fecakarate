@@ -1,0 +1,24 @@
+{
+ "code": "M05",
+ "langue": "en",
+ "questions": [
+  {
+   "id": "M05-Q01",
+   "tranche": "toutes",
+   "question": "May a small sum of money be accepted as a gift?",
+   "fondement": "Ethics, art. 13, para. 1"
+  },
+  {
+   "id": "M05-Q02",
+   "tranche": "toutes",
+   "question": "When is the declaration of interests handed in?",
+   "fondement": "Ethics, art. 16, para. 1"
+  },
+  {
+   "id": "M05-Q03",
+   "tranche": "toutes",
+   "question": "To whom should violence reported to the Ethics Committee be passed?",
+   "fondement": "Ethics, art. 30, para. 4"
+  }
+ ]
+}

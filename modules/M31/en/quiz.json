@@ -1,0 +1,36 @@
+{
+ "code": "M31",
+ "langue": "en",
+ "questions": [
+  {
+   "id": "M31-Q01",
+   "tranche": "toutes",
+   "question": "Can the supervisor settle a claim on the admissibility of a list?",
+   "fondement": "Electoral, art. 44, para. 4"
+  },
+  {
+   "id": "M31-Q02",
+   "tranche": "toutes",
+   "question": "Within what time is the report handed in?",
+   "fondement": "Electoral, art. 48, para. 1"
+  },
+  {
+   "id": "M31-Q03",
+   "tranche": "toutes",
+   "question": "Can a voter in the league supervise it?",
+   "fondement": "Electoral, art. 42, para. 3"
+  },
+  {
+   "id": "M31-Q04",
+   "tranche": "toutes",
+   "question": "Is the count public?",
+   "fondement": "Electoral, art. 32, para. 1"
+  },
+  {
+   "id": "M31-Q05",
+   "tranche": "toutes",
+   "question": "Within what time does a candidate request the supervisor's challenge?",
+   "fondement": "Electoral, art. 43, para. 3"
+  }
+ ]
+}

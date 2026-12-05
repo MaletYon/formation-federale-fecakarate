@@ -1,0 +1,30 @@
+{
+ "code": "R3",
+ "langue": "en",
+ "questions": [
+  {
+   "id": "R3-Q01",
+   "tranche": "toutes",
+   "question": "May a member of a league committee bet on a football match involving a multi-sport club under his authority?",
+   "fondement": "Manipulation, art. 6, para. 5"
+  },
+  {
+   "id": "R3-Q02",
+   "tranche": "toutes",
+   "question": "A parent offers a judge a low-value bouquet after a grading. What does the judge do?",
+   "fondement": "Manipulation, art. 15, para. 2"
+  },
+  {
+   "id": "R3-Q03",
+   "tranche": "toutes",
+   "question": "Is refusing to answer the integrity investigator a violation?",
+   "fondement": "Manipulation, art. 11"
+  },
+  {
+   "id": "R3-Q04",
+   "tranche": "toutes",
+   "question": "Where should an approach concerning the chair of the Board of Directors be reported?",
+   "fondement": "Manipulation, art. 20, para. 3"
+  }
+ ]
+}

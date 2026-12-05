@@ -1,0 +1,30 @@
+{
+ "code": "R1",
+ "langue": "en",
+ "questions": [
+  {
+   "id": "R1-Q01",
+   "tranche": "toutes",
+   "question": "A parent confides a suspicion to you. Must you investigate before passing it on?",
+   "fondement": "Safeguarding, art. 17, para. 3"
+  },
+  {
+   "id": "R1-Q02",
+   "tranche": "toutes",
+   "question": "Can the league president suspend a coach who is under suspicion?",
+   "fondement": "Statutes, art. 43, para. 1"
+  },
+  {
+   "id": "R1-Q03",
+   "tranche": "toutes",
+   "question": "Is failure to report a serious breach?",
+   "fondement": "Safeguarding, art. 15, para. 2"
+  },
+  {
+   "id": "R1-Q04",
+   "tranche": "toutes",
+   "question": "What does the club do in immediate danger, before any decision?",
+   "fondement": "Safeguarding, art. 24, para. 2"
+  }
+ ]
+}

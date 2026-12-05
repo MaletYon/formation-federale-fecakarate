@@ -1,0 +1,36 @@
+{
+ "code": "M33",
+ "langue": "en",
+ "questions": [
+  {
+   "id": "M33-Q01",
+   "tranche": "toutes",
+   "question": "How many proxies may a delegate hold?",
+   "fondement": "Statutes, art. 23, para. 1"
+  },
+  {
+   "id": "M33-Q02",
+   "tranche": "toutes",
+   "question": "Within what time must a written question be sent to the Executive Board?",
+   "fondement": "IR, art. 19, para. 1"
+  },
+  {
+   "id": "M33-Q03",
+   "tranche": "toutes",
+   "question": "Is the vote on discharge secret?",
+   "fondement": "Statutes, art. 24, para. 3"
+  },
+  {
+   "id": "M33-Q04",
+   "tranche": "toutes",
+   "question": "Which training document is received before the discharge vote?",
+   "fondement": "IR, art. 21, para. 1"
+  },
+  {
+   "id": "M33-Q05",
+   "tranche": "toutes",
+   "question": "When is the list of voters closed?",
+   "fondement": "IR, art. 16, para. 2"
+  }
+ ]
+}

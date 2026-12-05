@@ -1,0 +1,36 @@
+{
+ "code": "M26",
+ "langue": "en",
+ "questions": [
+  {
+   "id": "M26-Q01",
+   "tranche": "toutes",
+   "question": "A member of the grading commission examines the file of a pupil from his club. What does he do?",
+   "fondement": "Commissions, art. 7, para. 2"
+  },
+  {
+   "id": "M26-Q02",
+   "tranche": "toutes",
+   "question": "How many standing commissions may one sit on?",
+   "fondement": "Commissions, art. 11, para. 1"
+  },
+  {
+   "id": "M26-Q03",
+   "tranche": "toutes",
+   "question": "The parent body rejects a proposal. Must it give reasons?",
+   "fondement": "Commissions, art. 20"
+  },
+  {
+   "id": "M26-Q04",
+   "tranche": "toutes",
+   "question": "Within what time is the annual report due?",
+   "fondement": "Commissions, art. 21, para. 1"
+  },
+  {
+   "id": "M26-Q05",
+   "tranche": "toutes",
+   "question": "Where is a declaration of a conflict of interest recorded?",
+   "fondement": "Commissions, art. 13, para. 4"
+  }
+ ]
+}

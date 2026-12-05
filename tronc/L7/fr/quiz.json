@@ -28,25 +28,25 @@
   },
   {
    "id": "L7-Q05",
-   "tranche": "+ 21 ans",
+   "tranche": "+21",
    "question": "Qui peut voir ton dossier antidopage ?",
    "fondement": "Statuts, art. 84, al. 4"
   },
   {
    "id": "L7-Q06",
-   "tranche": "18-21 ans",
+   "tranche": "18-21",
    "question": "À 19 ans, qui donne ton consentement ?",
    "fondement": "Données, art. 12, al. 2"
   },
   {
    "id": "L7-Q07",
-   "tranche": "15-18 ans",
+   "tranche": "15-18",
    "question": "Ton numéro de téléphone peut-il être publié ?",
    "fondement": "Données, art. 12, al. 5"
   },
   {
    "id": "L7-Q08",
-   "tranche": "- 15 ans",
+   "tranche": "-15",
    "question": "Peut-on te photographier à la pesée ?",
    "fondement": "Données, art. 16, al. 4"
   }

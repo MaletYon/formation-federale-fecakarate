@@ -1,0 +1,24 @@
+{
+ "code": "M06",
+ "langue": "en",
+ "questions": [
+  {
+   "id": "M06-Q01",
+   "tranche": "toutes",
+   "question": "May a vote on a person be taken by show of hands?",
+   "fondement": "IR, art. 9, para. 2"
+  },
+  {
+   "id": "M06-Q02",
+   "tranche": "toutes",
+   "question": "May the Executive Board create an office not provided for by the texts?",
+   "fondement": "Statutes, art. 35, para. 3"
+  },
+  {
+   "id": "M06-Q03",
+   "tranche": "toutes",
+   "question": "Is discharge voted for members of the Board of Directors?",
+   "fondement": "Statutes, art. 24, para. 1"
+  }
+ ]
+}

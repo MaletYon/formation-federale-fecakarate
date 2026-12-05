@@ -1,0 +1,24 @@
+{
+ "code": "M02",
+ "langue": "en",
+ "questions": [
+  {
+   "id": "M02-Q01",
+   "tranche": "toutes",
+   "question": "What are the four steps of expenditure?",
+   "fondement": "Financial, art. 13, para. 1"
+  },
+  {
+   "id": "M02-Q02",
+   "tranche": "toutes",
+   "question": "Does the President's signature alone allow a payment?",
+   "fondement": "Financial, art. 15, para. 3"
+  },
+  {
+   "id": "M02-Q03",
+   "tranche": "toutes",
+   "question": "May a purchase be split to avoid three quotes?",
+   "fondement": "Financial, art. 17, para. 3"
+  }
+ ]
+}

@@ -28,25 +28,25 @@
   },
   {
    "id": "L8-Q05",
-   "tranche": "+ 21 ans",
+   "tranche": "+21",
    "question": "Après la CRL, quelle est l'étape suivante pour un différend sportif ?",
    "fondement": "Statuts, art. 46, al. 1"
   },
   {
    "id": "L8-Q06",
-   "tranche": "18-21 ans",
+   "tranche": "18-21",
    "question": "À 20 ans, as-tu besoin de ton représentant pour faire appel ?",
    "fondement": "Statuts, art. 8, f"
   },
   {
    "id": "L8-Q07",
-   "tranche": "15-18 ans",
+   "tranche": "15-18",
    "question": "Qui t'assiste dans ton recours à 16 ans ?",
    "fondement": "Statuts, art. 13, al. 5"
   },
   {
    "id": "L8-Q08",
-   "tranche": "- 15 ans",
+   "tranche": "-15",
    "question": "Si un adulte te fait du mal au dojo, peux-tu aller à la police ?",
    "fondement": "Statuts, art. 47, al. 6"
   }

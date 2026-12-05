@@ -1,0 +1,5 @@
+# C1. Competitor and selection
+
+**Why.** A competitor must know the conditions of entry, the weigh-in, the selection criteria and the appeal, all of which play out within a few days.
+
+**Content.** An active competitor licence when entries close (Competitions, art. 9, para. 1). Weigh-in by two officials of the same sex as the athletes, without images (Competitions, art. 13). Educational events without titles for children under twelve (Competitions, art. 11, para. 1). Criteria published before the season, with results and ranking counting for at least seventy per cent (Competitions, art. 23, para. 1 ; Competitions, art. 23, para. 2). The list is published twenty-one days before departure, with the criterion for each athlete (Competitions, art. 24, para. 3). Appeal within five days, decision within seventy-two hours (Competitions, art. 25, para. 1 ; Competitions, art. 25, para. 2). No money may be demanded in return for selection (Competitions, art. 26, para. 1). For international events, referral to the recognised WADA and International Olympic Committee (IOC) courses (Anti-Doping, art. 26 ; Manipulation, art. 19, para. 4).

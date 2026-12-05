@@ -1,0 +1,36 @@
+{
+ "code": "M30",
+ "langue": "en",
+ "questions": [
+  {
+   "id": "M30-Q01",
+   "tranche": "toutes",
+   "question": "How long does the mandate last?",
+   "fondement": "Statutes, art. 65, para. 4"
+  },
+  {
+   "id": "M30-Q02",
+   "tranche": "toutes",
+   "question": "Can the administrator stand at the following election?",
+   "fondement": "Statutes, art. 65, para. 2"
+  },
+  {
+   "id": "M30-Q03",
+   "tranche": "toutes",
+   "question": "Within what time must the body's GA be convened?",
+   "fondement": "Statutes, art. 65, para. 3"
+  },
+  {
+   "id": "M30-Q04",
+   "tranche": "toutes",
+   "question": "Can he suspend a club's affiliation?",
+   "fondement": "Statutes, art. 65, para. 3"
+  },
+  {
+   "id": "M30-Q05",
+   "tranche": "toutes",
+   "question": "To whom does he report?",
+   "fondement": "Statutes, art. 65, para. 5"
+  }
+ ]
+}

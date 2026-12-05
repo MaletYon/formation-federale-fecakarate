@@ -1,0 +1,24 @@
+{
+ "code": "M16",
+ "langue": "en",
+ "questions": [
+  {
+   "id": "M16-Q01",
+   "tranche": "toutes",
+   "question": "May the coach award a DAN grade?",
+   "fondement": "Clubs, art. 13, para. 3"
+  },
+  {
+   "id": "M16-Q02",
+   "tranche": "toutes",
+   "question": "How often must the criminal record extract be produced?",
+   "fondement": "Safeguarding, art. 9, para. 2"
+  },
+  {
+   "id": "M16-Q03",
+   "tranche": "toutes",
+   "question": "May a coach use his personal account to write to a 15-year-old athlete?",
+   "fondement": "Safeguarding, art. 13, para. 1"
+  }
+ ]
+}

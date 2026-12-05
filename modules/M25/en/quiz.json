@@ -1,0 +1,36 @@
+{
+ "code": "M25",
+ "langue": "en",
+ "questions": [
+  {
+   "id": "M25-Q01",
+   "tranche": "toutes",
+   "question": "Does the officer inform the President of a report received?",
+   "fondement": "Anti-Doping, art. 19, para. 4"
+  },
+  {
+   "id": "M25-Q02",
+   "tranche": "toutes",
+   "question": "Within what time does he forward a report?",
+   "fondement": "Anti-Doping, art. 19, para. 4"
+  },
+  {
+   "id": "M25-Q03",
+   "tranche": "toutes",
+   "question": "Does he keep a copy of a TUE application?",
+   "fondement": "Anti-Doping, art. 17, para. 2"
+  },
+  {
+   "id": "M25-Q04",
+   "tranche": "toutes",
+   "question": "May his annual report name an athlete who tested positive?",
+   "fondement": "Anti-Doping, art. 33"
+  },
+  {
+   "id": "M25-Q05",
+   "tranche": "toutes",
+   "question": "May the officer be a selector?",
+   "fondement": "Anti-Doping, art. 10"
+  }
+ ]
+}

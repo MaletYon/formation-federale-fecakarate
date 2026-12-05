@@ -28,25 +28,25 @@
   },
   {
    "id": "L1-Q05",
-   "tranche": "+ 21 ans",
+   "tranche": "+21",
    "question": "Peut-on être élu au CA sans licence active ?",
    "fondement": "Statuts, art. 71, al. 1"
   },
   {
    "id": "L1-Q06",
-   "tranche": "18-21 ans",
+   "tranche": "18-21",
    "question": "À quelles fonctions peut-on être candidat dès 18 ans ?",
    "fondement": "Statuts, art. 71, al. 1"
   },
   {
    "id": "L1-Q07",
-   "tranche": "15-18 ans",
+   "tranche": "15-18",
    "question": "À partir de quel âge vote-t-on pour la commission des athlètes ?",
    "fondement": "Statuts, art. 49, al. 3"
   },
   {
    "id": "L1-Q08",
-   "tranche": "- 15 ans",
+   "tranche": "-15",
    "question": "Dans quoi ton club est-il rangé ?",
    "fondement": "Statuts, art. 9, al. 1"
   }

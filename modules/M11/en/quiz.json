@@ -1,0 +1,24 @@
+{
+ "code": "M11",
+ "langue": "en",
+ "questions": [
+  {
+   "id": "M11-Q01",
+   "tranche": "toutes",
+   "question": "How many panel members at least for a 5th DAN?",
+   "fondement": "Grades, art. 14, para. 2"
+  },
+  {
+   "id": "M11-Q02",
+   "tranche": "toutes",
+   "question": "Within what time is a result ratified?",
+   "fondement": "Grades, art. 17, para. 1"
+  },
+  {
+   "id": "M11-Q03",
+   "tranche": "toutes",
+   "question": "Must a panel member hold a grade higher than the grade examined?",
+   "fondement": "Grades, art. 14, para. 3"
+  }
+ ]
+}

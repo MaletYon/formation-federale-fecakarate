@@ -1,0 +1,24 @@
+{
+ "code": "M18",
+ "langue": "en",
+ "questions": [
+  {
+   "id": "M18-Q01",
+   "tranche": "toutes",
+   "question": "Are anti-doping violations judged by the federal chambers?",
+   "fondement": "Statutes, art. 79, para. 4"
+  },
+  {
+   "id": "M18-Q02",
+   "tranche": "toutes",
+   "question": "May a member of the support personnel who is himself suspended provide a service to an athlete?",
+   "fondement": "Anti-Doping, art. 12, h"
+  },
+  {
+   "id": "M18-Q03",
+   "tranche": "toutes",
+   "question": "When does the Federation distribute the prohibited list?",
+   "fondement": "Anti-Doping, art. 9"
+  }
+ ]
+}

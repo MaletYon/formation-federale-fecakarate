@@ -1,0 +1,24 @@
+{
+ "code": "M08",
+ "langue": "en",
+ "questions": [
+  {
+   "id": "M08-Q01",
+   "tranche": "toutes",
+   "question": "Do the statutory auditors vote at the GA?",
+   "fondement": "Statutes, art. 38, para. 2"
+  },
+  {
+   "id": "M08-Q02",
+   "tranche": "toutes",
+   "question": "Who examines the accounts of a departmental league?",
+   "fondement": "Statutes, art. 38, para. 3"
+  },
+  {
+   "id": "M08-Q03",
+   "tranche": "toutes",
+   "question": "Within what time does a league transfer the balance of an audited own account?",
+   "fondement": "IIAC, art. 25, para. 4"
+  }
+ ]
+}

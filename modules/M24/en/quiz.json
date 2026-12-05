@@ -1,0 +1,36 @@
+{
+ "code": "M24",
+ "langue": "en",
+ "questions": [
+  {
+   "id": "M24-Q01",
+   "tranche": "toutes",
+   "question": "Can a district committee suspend a club that does not pay?",
+   "fondement": "Leagues, art. 13"
+  },
+  {
+   "id": "M24-Q02",
+   "tranche": "toutes",
+   "question": "For convenience, the treasurer keeps the funds on his personal phone. Is that allowed?",
+   "fondement": "Leagues, art. 20, para. 2"
+  },
+  {
+   "id": "M24-Q03",
+   "tranche": "toutes",
+   "question": "The quorum is not reached. What is drawn up and within what time is it sent?",
+   "fondement": "Leagues, art. 11, para. 1"
+  },
+  {
+   "id": "M24-Q04",
+   "tranche": "toutes",
+   "question": "What is the higher body of a district league?",
+   "fondement": "Statutes, art. 8, g"
+  },
+  {
+   "id": "M24-Q05",
+   "tranche": "toutes",
+   "question": "The president refuses to sign an approved expense. Who performs it after formal notice?",
+   "fondement": "Statutes, art. 60, para. 2"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "code": "M13",
+ "langue": "en",
+ "questions": [
+  {
+   "id": "M13-Q01",
+   "tranche": "toutes",
+   "question": "How many days before a national competition must authorisation be requested?",
+   "fondement": "Competitions, art. 5, para. 2"
+  },
+  {
+   "id": "M13-Q02",
+   "tranche": "toutes",
+   "question": "Is a competition without a doctor possible?",
+   "fondement": "Competitions, art. 14, para. 1"
+  },
+  {
+   "id": "M13-Q03",
+   "tranche": "toutes",
+   "question": "Suspension after a concussion for an under-eighteen?",
+   "fondement": "Competitions, art. 15, para. 2"
+  }
+ ]
+}
