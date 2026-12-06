@@ -198,7 +198,7 @@
   function quiz(zone, c, b, nombre, fin) {
     zone.innerHTML = '';
     var tr = tranche(), qs;
-    if (nombre === 5 && b[tr] && b[tr].length) qs = tirer(b.toutes || [], 4).concat(tirer(b[tr], 1));
+    if (b[tr] && b[tr].length) qs = tirer(b.toutes || [], nombre - Math.round(nombre / 5)).concat(tirer(b[tr], Math.round(nombre / 5)));
     else qs = tirer(b.toutes || [], nombre);
     var f = el('form');
     qs.forEach(function (q, i) {
@@ -240,7 +240,7 @@
     var zone = el('div'); vue.appendChild(zone);
     var fin = function (s) { valider(c, s); zone.appendChild(el('button', { 'class': 'bouton plein', texte: t('retour'), onclick: vueParcours })); };
     var b = banque(c);
-    if (b) zone.appendChild(el('button', { 'class': 'bouton plein', texte: t('commencer_quiz'), onclick: function () { quiz(zone, c, b, 5, fin); } }));
+    if (b) zone.appendChild(el('button', { 'class': 'bouton plein', texte: t('commencer_quiz'), onclick: function () { quiz(zone, c, b, 10, fin); } }));
     else { zone.appendChild(el('p', { 'class': 'message info', texte: t('pas_de_banque') })); zone.appendChild(boutonLu(45, function () { valider(c, null); vueParcours(); })); }
   }
 

@@ -138,7 +138,7 @@ Une seule traduction par notion, appliquée dans les capsules, les modules, les 
 | état de formation | training record |
 | livrable | deliverable |
 | responsable fédéral | federal officer |
-| responsable pédagogique | head of training |
+| responsable pédagogique | training director |
 | formateur | trainer |
 | plateforme | platform |
 | quiz | quiz |
