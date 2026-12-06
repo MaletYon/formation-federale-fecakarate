@@ -77,3 +77,32 @@ def lab(x):
     return x
 def hm(m):
     h,mn=divmod(m,60); return f'{h} h {mn:02d}' if mn else f'{h} h'
+
+# ---------------------------------------------------------------------------------------------
+# Parcours et modules attachés par le CA, hors annexe 2 du règlement de la formation continue
+# (art. 2, al. 6 et art. 6, al. 3). Ils ne modifient pas les annexes du règlement adopté par l'AG.
+# Tant que la date d'adoption est None, il s'agit d'une proposition : seuls le tronc et le socle
+# sont obligatoires (art. 2, al. 6) et le moteur affiche le reste comme proposé, sans échéance.
+# ---------------------------------------------------------------------------------------------
+P_CA=[('Vivier','Médiateurs',True,T+S+['6','30'])]          # retenu par Thierry le 6 décembre 2026
+ADOPTION_CA={'Médiateurs':None,'domaines':None}               # date de la décision du CA, JJ/MM/AAAA
+# Module du domaine de chaque commission permanente (annexe 6 du règlement type des commissions).
+# Il remplace « module du domaine » (D) dans les parcours des membres et présidents de commission.
+COMMISSIONS={
+ 'COM-ORG':("Commission d'organisation des compétitions et des événements",'13'),
+ 'COM-SPO':('Commission du sponsoring et de la recherche de financements','2'),
+ 'COM-COMM':("Commission de la communication, du marketing, de l'informatique et de l'archivage",'4'),
+ 'COM-ASSU':('Commission des assurances','2'),
+ 'COM-SCOL':('Commission du sport scolaire et universitaire','20c'),
+ 'COM-FAP':('Commission des forces armées et de la police','28'),
+ 'COM-CORP':("Commission du sport corporatif et d'entreprise",'28'),
+ 'COM-AFF':('Commission des disciplines affinitaires','28'),
+ 'COM-ARB':("Commission d'arbitrage",'12'),
+ 'COM-GRA':('Commission des grades','11'),
+ 'COM-TRAD':("Commission du karaté traditionnel et de l'esprit budo",'28'),
+ 'COM-FORM':('Commission de la formation','16'),
+ 'COM-SEL':('Commission de la détection, du haut niveau et des sélections','14'),
+ 'COM-MEDI':('Commission médicale','17'),
+ 'COM-ATHL':('Commission des athlètes','27'),
+}
+DOMAINE={k:v[1] for k,v in COMMISSIONS.items()}

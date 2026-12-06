@@ -1347,5 +1347,94 @@
    ],
    "duree_min": 460
   }
- ]
+ ],
+ "parcours_ca": [
+  {
+   "niveau": "Vivier",
+   "fonction": "Médiateurs",
+   "mission_ponctuelle": true,
+   "ordre": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L6",
+    "L7",
+    "L8",
+    "1",
+    "5",
+    "R1",
+    "R2",
+    "R3",
+    "6",
+    "30"
+   ],
+   "duree_min": 700,
+   "adoption_ca": null
+  }
+ ],
+ "commissions": {
+  "COM-ORG": {
+   "libelle": "Commission d'organisation des compétitions et des événements",
+   "module_du_domaine": "13"
+  },
+  "COM-SPO": {
+   "libelle": "Commission du sponsoring et de la recherche de financements",
+   "module_du_domaine": "2"
+  },
+  "COM-COMM": {
+   "libelle": "Commission de la communication, du marketing, de l'informatique et de l'archivage",
+   "module_du_domaine": "4"
+  },
+  "COM-ASSU": {
+   "libelle": "Commission des assurances",
+   "module_du_domaine": "2"
+  },
+  "COM-SCOL": {
+   "libelle": "Commission du sport scolaire et universitaire",
+   "module_du_domaine": "20c"
+  },
+  "COM-FAP": {
+   "libelle": "Commission des forces armées et de la police",
+   "module_du_domaine": "28"
+  },
+  "COM-CORP": {
+   "libelle": "Commission du sport corporatif et d'entreprise",
+   "module_du_domaine": "28"
+  },
+  "COM-AFF": {
+   "libelle": "Commission des disciplines affinitaires",
+   "module_du_domaine": "28"
+  },
+  "COM-ARB": {
+   "libelle": "Commission d'arbitrage",
+   "module_du_domaine": "12"
+  },
+  "COM-GRA": {
+   "libelle": "Commission des grades",
+   "module_du_domaine": "11"
+  },
+  "COM-TRAD": {
+   "libelle": "Commission du karaté traditionnel et de l'esprit budo",
+   "module_du_domaine": "28"
+  },
+  "COM-FORM": {
+   "libelle": "Commission de la formation",
+   "module_du_domaine": "16"
+  },
+  "COM-SEL": {
+   "libelle": "Commission de la détection, du haut niveau et des sélections",
+   "module_du_domaine": "14"
+  },
+  "COM-MEDI": {
+   "libelle": "Commission médicale",
+   "module_du_domaine": "17"
+  },
+  "COM-ATHL": {
+   "libelle": "Commission des athlètes",
+   "module_du_domaine": "27"
+  }
+ },
+ "adoption_ca_domaines": null
 }

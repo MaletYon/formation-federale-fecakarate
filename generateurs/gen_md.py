@@ -36,5 +36,8 @@ open('../md/02_parcours.md','w').write('\n'.join(p)+'\n')
 # parcours.json
 J={'unites':{k:{'titre':TITRES.get(k.rstrip('c'),k),'duree_min':v} for k,v in DUR.items() if k not in('D','E')},
    'parcours':[{'niveau':n,'fonction':f,'mission_ponctuelle':mi,'ordre':l,'duree_min':sum(DUR[x] for x in l)} for n,f,mi,l in P_]}
+J['parcours_ca']=[{'niveau':n,'fonction':f,'mission_ponctuelle':mi,'ordre':l,'duree_min':sum(DUR[x] for x in l),'adoption_ca':ADOPTION_CA.get(f)} for n,f,mi,l in P_CA]
+J['commissions']={k:{'libelle':v[0],'module_du_domaine':v[1]} for k,v in COMMISSIONS.items()}
+J['adoption_ca_domaines']=ADOPTION_CA['domaines']
 json.dump(J,open('../md/parcours.json','w'),ensure_ascii=False,indent=1)
 print('ok')
