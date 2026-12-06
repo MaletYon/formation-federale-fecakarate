@@ -61,12 +61,21 @@
     if (d.getMonth() < n.getMonth() || (d.getMonth() === n.getMonth() && d.getDate() < n.getDate())) age--;
     return age < 15 ? '-15' : age < 18 ? '15-18' : age < 21 ? '18-21' : '+21';
   }
+  var REMPLACE = { '20c': 'R1', '18c': 'R2', '19c': 'R3' };
   function ordre() {
-    var o = TRONC.slice();
+    var o = TRONC.slice(), coms = (etat.profil && etat.profil.commissions) || [], C = D.commissions || {};
     ((etat.profil && etat.profil.fonctions) || []).forEach(function (i) {
-      (D.parcours[i] ? D.parcours[i].ordre : []).forEach(function (c) { if (o.indexOf(c) < 0) o.push(c); });
+      (D.parcours[i] ? D.parcours[i].ordre : []).forEach(function (c) {
+        /* module du domaine : celui de chaque commission choisie dans le profil (décision du CA) */
+        var liste = c === 'D' ? coms.map(function (k) { return C[k] && C[k].module; }).filter(Boolean) : [c];
+        liste.forEach(function (x) { if (o.indexOf(x) < 0) o.push(x); });
+      });
     });
+    Object.keys(REMPLACE).forEach(function (n) { var r = o.indexOf(REMPLACE[n]); if (o.indexOf(n) >= 0 && r >= 0) o.splice(r, 1); });
     return o.filter(function (c) { return D.unites[c]; });
+  }
+  function aCommission() {
+    return ((etat.profil && etat.profil.fonctions) || []).some(function (i) { return D.parcours[i] && D.parcours[i].ordre.indexOf('D') >= 0; });
   }
   function valide(code) {
     var v = etat.prog[code]; if (!v) return false;
@@ -116,13 +125,24 @@
       if (!groupes[g]) { groupes[g] = el('fieldset', {}, [el('legend', { texte: g })]); f.appendChild(groupes[g]); }
       var cb = el('input', { type: 'checkbox', name: 'f', value: String(i) });
       if ((p.fonctions || []).indexOf(i) >= 0) cb.checked = true;
-      groupes[g].appendChild(el('label', {}, [cb, ' ' + pc.fonction[lg]]));
+      groupes[g].appendChild(el('label', {}, [cb, ' ' + pc.fonction[lg] + (pc.ca && !pc.adopte ? ' (' + t('propose_ca') + ')' : '')]));
     });
+    if (D.commissions) {
+      var fc = el('fieldset', {}, [el('legend', { texte: t('commissions') })]);
+      fc.appendChild(el('p', { texte: t('commissions_aide') }));
+      Object.keys(D.commissions).forEach(function (k) {
+        var cb = el('input', { type: 'checkbox', name: 'c', value: k });
+        if ((p.commissions || []).indexOf(k) >= 0) cb.checked = true;
+        fc.appendChild(el('label', {}, [cb, ' ' + D.commissions[k][lg]]));
+      });
+      f.appendChild(fc);
+    }
     f.appendChild(el('button', { 'class': 'bouton plein', type: 'submit', texte: t('enregistrer') }));
     f.addEventListener('submit', function (e) {
       e.preventDefault();
       var fs = [].slice.call(f.querySelectorAll('input[name=f]:checked')).map(function (x) { return +x.value; });
-      etat.profil = { nom: f.nom.value.trim(), naissance: f.naissance.value, identifiant: f.identifiant.value.trim(), fonctions: fs };
+      var cs = [].slice.call(f.querySelectorAll('input[name=c]:checked')).map(function (x) { return x.value; });
+      etat.profil = { nom: f.nom.value.trim(), naissance: f.naissance.value, identifiant: f.identifiant.value.trim(), fonctions: fs, commissions: cs };
       sauver(); vueParcours();
     });
     vue.appendChild(f);
@@ -135,6 +155,7 @@
     vue.appendChild(el('h1', { texte: t('parcours') + ' · ' + t('saison') + ' ' + ANNEE }));
     vue.appendChild(el('p', { texte: (etat.profil.nom || '') + ' · ' + t('tranche') + ' : ' + t(noms[tr]) }));
     vue.appendChild(el('p', { 'class': 'regle', texte: t('regle') }));
+    if (aCommission() && !((etat.profil.commissions || []).length)) vue.appendChild(el('p', { 'class': 'message info', texte: t('commission_manquante') }));
     var st = statuts(), ol = el('ol', { 'class': 'parcours' }), fini = true;
     ordre().forEach(function (c) {
       var s = st[c], u = D.unites[c];
