@@ -3,7 +3,7 @@
    langues.js (chaînes FR et EN). Progression et profil dans le stockage local du navigateur. */
 (function () {
   'use strict';
-  var D = window.NS_DONNEES, Q = window.NS_QUIZ || {}, L = window.NS_LANGUES;
+  var D = window.NS_DONNEES, Q = window.NS_QUIZ || {}, L = window.NS_LANGUES, CAS = window.NS_CAS || {};
   var CLE = 'ns_fc_' + D.formation, SEUIL = 0.7, ANNEE = new Date().getFullYear();
   var TRONC = ['L1', 'L2', 'L3', 'L4', 'L5', 'L6', 'L7', 'L8'];
   var etat = charger();
@@ -263,6 +263,14 @@
       ol.appendChild(li);
     });
     vue.appendChild(ol);
+    if (CAS[c]) {
+      vue.appendChild(el('h2', { texte: t('cas_pratique') }));
+      var ec = etat.prog['cas:' + c];
+      var bc = el('div', { 'class': 'question' }, [el('strong', { texte: CAS[c].titre[lg] }),
+        el('p', { texte: t('cas_facultatif') + (ec ? ' ' + t('cas_meilleur') + ' : ' + ec.score + ' %.' : '') })]);
+      bc.appendChild(el('button', { 'class': 'bouton', texte: t('ouvrir_cas'), onclick: function () { vueCas(c); } }));
+      vue.appendChild(bc);
+    }
     vue.appendChild(el('h2', { texte: t('quiz_final') }));
     var zone = el('div'); vue.appendChild(zone);
     if (!ouvert && seqs.length) { zone.appendChild(el('p', { 'class': 'message info', texte: t('quiz_final_attente') })); return; }
@@ -270,6 +278,63 @@
     var b = banque(c);
     if (b) zone.appendChild(el('button', { 'class': 'bouton plein', texte: t('commencer_quiz'), onclick: function () { quiz(zone, c, b, 10, fin); } }));
     else { zone.appendChild(el('p', { 'class': 'message info', texte: t('pas_de_banque') })); zone.appendChild(boutonLu(10, function () { valider(c, null); vueParcours(); })); }
+  }
+
+  /* Cas pratiques : facultatifs, ils ne bloquent pas le parcours. Les réponses attendues ne sont
+     publiées que sous forme d'empreintes salées, comme pour les quiz. */
+  function nNum(v, d) {
+    v = String(v).replace(/[\s  ]/g, '').replace(/%$/, '').replace(/fcfa$/i, '');
+    if (/^-?\d{1,3}([.,]\d{3})+$/.test(v) && !d) v = v.replace(/[.,]/g, '');
+    else v = v.replace(',', '.');
+    if (v === '' || isNaN(Number(v))) return null;
+    return Number(v).toFixed(d || 0);
+  }
+  function casJuste(k, rep) {
+    var n = k.type === 'num' ? nNum(rep, k.decimales) : norm(rep);
+    if (n === null || n === '') return false;
+    return k.h.indexOf(sha256(k.s + '|' + k.id + '|' + n)) >= 0;
+  }
+  function vueCas(c) {
+    nav('parcours'); vider();
+    var k = CAS[c], base = 'cas/' + c + '/';
+    vue.appendChild(el('button', { 'class': 'bouton pas-imprimer', texte: t('retour_module'), onclick: function () { vueModule(c); } }));
+    vue.appendChild(el('h1', { texte: c + ' · ' + k.titre[lg] }));
+    vue.appendChild(el('p', { 'class': 'regle', texte: t('cas_role') + ' : ' + k.role[lg] + '. ' + t('cas_duree') + ' : ' + k.duree + ' ' + t('minutes') + '. ' + t('cas_seuil') + ' : ' + k.seuil + ' %.' }));
+    vue.appendChild(el('p', { texte: k.briefing[lg] }));
+    vue.appendChild(el('h2', { texte: t('cas_pieces') }));
+    var ul = el('ul');
+    k.pieces[lg].forEach(function (p) { ul.appendChild(el('li', {}, [el('a', { href: base + p, download: '' , texte: p.split('/').pop() })])); });
+    k.modeles.forEach(function (m) { ul.appendChild(el('li', {}, [el('a', { href: base + m, download: '', texte: m }), ' (' + t('cas_modele') + ')'])); });
+    vue.appendChild(ul);
+    if (k.rappel[lg].length) {
+      vue.appendChild(el('h2', { texte: t('cas_rappels') }));
+      var ur = el('ul'); k.rappel[lg].forEach(function (r) { ur.appendChild(el('li', { texte: r })); }); vue.appendChild(ur);
+    }
+    vue.appendChild(el('h2', { texte: t('cas_controles') }));
+    var f = el('form');
+    k.controles.forEach(function (q, i) {
+      var d = el('div', { 'class': 'question' }, [el('p', {}, [el('strong', { texte: (i + 1) + '. ' }), q.q[lg] + ' (' + q.points + ' pts)'])]);
+      d.appendChild(el('input', { type: 'text', name: q.id, 'class': 'saisie', autocomplete: 'off' }));
+      f.appendChild(d);
+    });
+    f.appendChild(el('button', { 'class': 'bouton plein', type: 'submit', texte: t('valider') }));
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var pts = 0, tot = 0;
+      k.controles.forEach(function (q, i) {
+        var bloc = f.children[i], rep = f.querySelector('input[name="' + q.id + '"]').value, ok = casJuste(q, rep);
+        tot += q.points; if (ok) pts += q.points;
+        bloc.className = 'question ' + (ok ? 'ok' : 'ko');
+      });
+      var sc = Math.round(100 * pts / tot), ancien = etat.prog['cas:' + c];
+      var hist = (ancien && ancien.essais) || [];
+      hist.push({ date: new Date().toISOString().slice(0, 10), score: sc });
+      etat.prog['cas:' + c] = { score: Math.max(sc, ancien ? ancien.score : 0), essais: hist.slice(-10), date: hist[hist.length - 1].date };
+      sauver();
+      var m = f.querySelector('.message'); if (m) m.remove();
+      f.appendChild(el('p', { 'class': 'message ' + (sc >= k.seuil ? 'ok' : 'ko'), texte: t('score') + ' : ' + sc + ' %. ' + (sc >= k.seuil ? t('cas_reussi') : t('cas_echoue')) }));
+    });
+    vue.appendChild(f);
   }
 
   function vueSequence(c, s) {
@@ -293,6 +358,13 @@
     }
     d.appendChild(el('p', { texte: t('version') }));
     vue.appendChild(d);
+    var cs = Object.keys(etat.prog).filter(function (x) { return x.indexOf('cas:') === 0; }).sort();
+    if (cs.length) {
+      vue.appendChild(el('h2', { texte: t('cas_pratiques') }));
+      var tc = el('table', { 'class': 'contenu' });
+      cs.forEach(function (x) { var cc = x.slice(4); tc.appendChild(el('tr', {}, [el('td', { texte: cc }), el('td', { texte: CAS[cc] ? CAS[cc].titre[lg] : '' }), el('td', { texte: etat.prog[x].score + ' %' }), el('td', { texte: etat.prog[x].date })])); });
+      vue.appendChild(tc);
+    }
     vue.appendChild(el('button', { 'class': 'bouton plein pas-imprimer', texte: t('imprimer'), onclick: function () { window.print(); } }));
   }
 

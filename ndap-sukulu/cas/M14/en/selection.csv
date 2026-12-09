@@ -1,0 +1,15 @@
+﻿Federal ID;Age;Sex;Selected on published criterion;Legal representative's authorisation
+FK-1003001;15;F;yes;yes
+FK-1003002;16;F;yes;yes
+FK-1003003;17;M;yes;no
+FK-1003004;16;M;yes;yes
+FK-1003005;19;F;yes;no
+FK-1003006;20;M;yes;yes
+FK-1003007;19;M;yes;yes
+FK-1003008;22;M;yes;
+FK-1003009;24;F;yes;
+FK-1003010;21;M;yes;
+FK-1003011;23;M;no;
+FK-1003012;26;F;yes;
+FK-1003013;25;M;yes;
+FK-1003014;22;F;yes;

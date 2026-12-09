@@ -1,0 +1,5 @@
+Rendre un avis sur un projet de critères de sélection
+Ligue régionale de karaté de PuthKelle (fictive)
+
+Données fictives. Ouvrez les fichiers CSV dans un tableur (séparateur point-virgule).
+Remplissez le modèle de rapport fourni, avec l'outil Excel s'il y en a un, puis reportez vos constats sur la plateforme.

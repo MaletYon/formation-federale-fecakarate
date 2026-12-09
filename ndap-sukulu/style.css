@@ -42,3 +42,4 @@ fieldset{border:1px solid var(--gris2);border-radius:6px;margin:8px 0}
 .att{border:3px double var(--vert);padding:24px;margin-top:12px}
 .att h2{text-align:center}
 @media print{header,footer,.pas-imprimer{display:none}.att{border:none}}
+.question input.saisie{font:inherit;padding:4px 6px;width:100%;max-width:360px}
