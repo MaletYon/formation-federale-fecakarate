@@ -263,10 +263,11 @@
       ol.appendChild(li);
     });
     vue.appendChild(ol);
-    if (CAS[c]) {
+    var kc = casDe(c);
+    if (kc) {
       vue.appendChild(el('h2', { texte: t('cas_pratique') }));
-      var ec = etat.prog['cas:' + c];
-      var bc = el('div', { 'class': 'question' }, [el('strong', { texte: CAS[c].titre[lg] }),
+      var ec = etat.prog['cas:' + kc];
+      var bc = el('div', { 'class': 'question' }, [el('strong', { texte: CAS[kc].titre[lg] }),
         el('p', { texte: t('cas_facultatif') + (ec ? ' ' + t('cas_meilleur') + ' : ' + ec.score + ' %.' : '') })]);
       bc.appendChild(el('button', { 'class': 'bouton', texte: t('ouvrir_cas'), onclick: function () { vueCas(c); } }));
       vue.appendChild(bc);
@@ -294,11 +295,12 @@
     if (n === null || n === '') return false;
     return k.h.indexOf(sha256(k.s + '|' + k.id + '|' + n)) >= 0;
   }
+  function casDe(c) { var k = /^\d/.test(c) ? 'M' + ('0' + parseInt(c, 10)).slice(-2) : c; return CAS[k] ? k : null; }
   function vueCas(c) {
     nav('parcours'); vider();
-    var k = CAS[c], base = 'cas/' + c + '/';
+    var kc = casDe(c), k = CAS[kc], base = 'cas/' + kc + '/';
     vue.appendChild(el('button', { 'class': 'bouton pas-imprimer', texte: t('retour_module'), onclick: function () { vueModule(c); } }));
-    vue.appendChild(el('h1', { texte: c + ' · ' + k.titre[lg] }));
+    vue.appendChild(el('h1', { texte: kc + ' · ' + k.titre[lg] }));
     vue.appendChild(el('p', { 'class': 'regle', texte: t('cas_role') + ' : ' + k.role[lg] + '. ' + t('cas_duree') + ' : ' + k.duree + ' ' + t('minutes') + '. ' + t('cas_seuil') + ' : ' + k.seuil + ' %.' }));
     vue.appendChild(el('p', { texte: k.briefing[lg] }));
     vue.appendChild(el('h2', { texte: t('cas_pieces') }));
@@ -326,10 +328,10 @@
         tot += q.points; if (ok) pts += q.points;
         bloc.className = 'question ' + (ok ? 'ok' : 'ko');
       });
-      var sc = Math.round(100 * pts / tot), ancien = etat.prog['cas:' + c];
+      var sc = Math.round(100 * pts / tot), ancien = etat.prog['cas:' + kc];
       var hist = (ancien && ancien.essais) || [];
       hist.push({ date: new Date().toISOString().slice(0, 10), score: sc });
-      etat.prog['cas:' + c] = { score: Math.max(sc, ancien ? ancien.score : 0), essais: hist.slice(-10), date: hist[hist.length - 1].date };
+      etat.prog['cas:' + kc] = { score: Math.max(sc, ancien ? ancien.score : 0), essais: hist.slice(-10), date: hist[hist.length - 1].date };
       sauver();
       var m = f.querySelector('.message'); if (m) m.remove();
       f.appendChild(el('p', { 'class': 'message ' + (sc >= k.seuil ? 'ok' : 'ko'), texte: t('score') + ' : ' + sc + ' %. ' + (sc >= k.seuil ? t('cas_reussi') : t('cas_echoue')) }));
