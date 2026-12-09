@@ -263,18 +263,22 @@
       ol.appendChild(li);
     });
     vue.appendChild(ol);
-    var kc = casDe(c);
+    /* Enchaînement strict : séquences, puis cas pratique réussi, puis quiz final. */
+    var kc = casDe(c), casOk = true;
     if (kc) {
       vue.appendChild(el('h2', { texte: t('cas_pratique') }));
       var ec = etat.prog['cas:' + kc];
+      casOk = !!(ec && ec.score >= CAS[kc].seuil);
       var bc = el('div', { 'class': 'question' }, [el('strong', { texte: CAS[kc].titre[lg] }),
-        el('p', { texte: t('cas_facultatif') + (ec ? ' ' + t('cas_meilleur') + ' : ' + ec.score + ' %.' : '') })]);
-      bc.appendChild(el('button', { 'class': 'bouton', texte: t('ouvrir_cas'), onclick: function () { vueCas(c); } }));
+        el('p', { texte: t('cas_obligatoire') + (ec ? ' ' + t('cas_meilleur') + ' : ' + ec.score + ' %.' : '') })]);
+      if (!ouvert && seqs.length) bc.appendChild(el('p', { 'class': 'message info', texte: t('cas_attente') }));
+      else bc.appendChild(el('button', { 'class': 'bouton' + (casOk ? '' : ' plein'), texte: t('ouvrir_cas'), onclick: function () { vueCas(c); } }));
       vue.appendChild(bc);
     }
     vue.appendChild(el('h2', { texte: t('quiz_final') }));
     var zone = el('div'); vue.appendChild(zone);
     if (!ouvert && seqs.length) { zone.appendChild(el('p', { 'class': 'message info', texte: t('quiz_final_attente') })); return; }
+    if (!casOk) { zone.appendChild(el('p', { 'class': 'message info', texte: t('quiz_final_cas') })); return; }
     var fin = function (s) { valider(c, s); zone.appendChild(el('p', { 'class': 'message ok', texte: t('module_valide') })); zone.appendChild(el('button', { 'class': 'bouton plein', texte: t('retour'), onclick: vueParcours })); };
     var b = banque(c);
     if (b) zone.appendChild(el('button', { 'class': 'bouton plein', texte: t('commencer_quiz'), onclick: function () { quiz(zone, c, b, 10, fin); } }));
