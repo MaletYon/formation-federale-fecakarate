@@ -60,6 +60,12 @@ FECAKARATE/
 
 Les banques de questions avec réponses, les corrigés des livrables, les comptes et la clé du contenu restent dans `COURS\Prototypes\Ndap Sukulu\cours\FECAKARATE`, jamais publiés.
 
+## Cas pratiques · Case studies
+
+Chaque module M01 à M33 propose un cas pratique facultatif, sur pièces, dans la Ligue régionale de karaté de PuthKelle (fictive). Le participant télécharge les pièces (CSV en français ou en anglais) et le modèle de rapport fédéral Version 2, remplit le modèle puis saisit ses constats chiffrés sur la plateforme, qui les corrige aussitôt. Le cas ne bloque pas le parcours ; le meilleur score figure sur l'attestation. Toutes les données sont fictives.
+
+Each module M01 to M33 offers an optional case study on documents, set in the fictitious PuthKelle Regional Karate League. Participants download the documents (CSV in French or English) and the federal report template, fill it in, then enter their findings on the platform, which marks them at once. The case does not block the pathway; the best score appears on the certificate. All data are fictitious.
+
 ## Progression stricte · Strict progression
 
 1. Le tronc L1 à L8 se valide chaque saison. Il ouvre tout le reste.
