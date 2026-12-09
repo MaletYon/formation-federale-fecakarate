@@ -62,9 +62,9 @@ Les banques de questions avec réponses, les corrigés des livrables, les compte
 
 ## Cas pratiques · Case studies
 
-Chaque module M01 à M33 propose un cas pratique facultatif, sur pièces, dans la Ligue régionale de karaté de PuthKelle (fictive). Le participant télécharge les pièces (CSV en français ou en anglais) et le modèle de rapport fédéral Version 2, remplit le modèle puis saisit ses constats chiffrés sur la plateforme, qui les corrige aussitôt. Le cas ne bloque pas le parcours ; le meilleur score figure sur l'attestation. Toutes les données sont fictives.
+Chaque module M01 à M33 comporte un cas pratique obligatoire, sur pièces, dans la Ligue régionale de karaté de PuthKelle (fictive). Le participant télécharge les pièces (CSV en français ou en anglais) et le modèle de rapport fédéral Version 2, remplit le modèle puis saisit ses constats chiffrés sur la plateforme, qui les corrige aussitôt. Le module s'enchaîne strictement : chaque séquence (texte et quiz de 5 questions), puis le cas pratique réussi, puis le quiz final. Le meilleur score du cas figure sur l'attestation. Toutes les données sont fictives.
 
-Each module M01 to M33 offers an optional case study on documents, set in the fictitious PuthKelle Regional Karate League. Participants download the documents (CSV in French or English) and the federal report template, fill it in, then enter their findings on the platform, which marks them at once. The case does not block the pathway; the best score appears on the certificate. All data are fictitious.
+Each module M01 to M33 includes a compulsory case study on documents, set in the fictitious PuthKelle Regional Karate League. Participants download the documents (CSV in French or English) and the federal report template, fill it in, then enter their findings on the platform, which marks them at once. The module runs in strict order: each sequence (text and 5-question quiz), then the case study passed, then the final quiz. The best case score appears on the certificate. All data are fictitious.
 
 ## Progression stricte · Strict progression
 
