@@ -344,7 +344,17 @@
     vue.appendChild(el('button', { 'class': 'bouton pas-imprimer', texte: t('retour'), onclick: function () { vueModule(c); } }));
     vue.appendChild(el('div', { 'class': 'contenu', html: s.html }));
     if (seqValide(c, s.id)) return;
-    vue.appendChild(boutonLu(45, function () { etat.prog['seq:' + c + ':' + s.id] = { date: new Date().toISOString().slice(0, 10) }; sauver(); vueModule(c); }));
+    var marquer = function (sc) { etat.prog['seq:' + c + ':' + s.id] = { date: new Date().toISOString().slice(0, 10), score: sc }; sauver(); };
+    var b = banque(c);
+    if (b && s.q && s.q.length) {
+      /* Quiz de séquence : 5 questions tirées des questions rattachées à la séquence, seuil de 70 %. */
+      var ids = {}; s.q.forEach(function (i) { ids[i] = 1; });
+      var bs = { toutes: (b.toutes || []).filter(function (q) { return ids[q.id]; }) };
+      vue.appendChild(el('h2', { texte: t('quiz_sequence') }));
+      var zone = el('div'); vue.appendChild(zone);
+      var fin = function (sc) { marquer(sc); zone.appendChild(el('p', { 'class': 'message ok', texte: t('sequence_validee') })); zone.appendChild(el('button', { 'class': 'bouton plein', texte: t('retour_module'), onclick: function () { vueModule(c); } })); };
+      zone.appendChild(el('button', { 'class': 'bouton plein', texte: t('commencer_quiz'), onclick: function () { quiz(zone, c, bs, 5, fin); } }));
+    } else vue.appendChild(boutonLu(45, function () { marquer(null); vueModule(c); }));
   }
 
   function vueAttestation() {
